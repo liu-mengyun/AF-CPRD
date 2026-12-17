@@ -1,0 +1,28 @@
+procedure,medcodeid,term,snomedctconceptid,snomedctdescriptionid
+cardioversion,278919017,Electrical cardioversion,180325003,877761000006115
+cardioversion,278920011,Direct current cardioversion,180325003,278920011
+cardioversion,278925018,Internal electrode cardioversion,180327006,278925018
+cardioversion,394646010,External cardioversion NEC,275148007,411081019
+cardioversion,411081019,External electrode cardioversion,275148007,411081019
+cardioversion,484191000000114,Cardioversion by intracardiac catheter,346011000,470454019
+cardioversion,538281000006115,Electrical cardioversion,180325003,278919017
+cardioversion,636661000000114,Chemical cardioversion,440142000,2794382013
+cardioversion,877751000006117,Electrical cardioversion NOS,180325003,877751000006117
+cardioversion,877771000006110,Extern.electrode cardioversion,686041000000108,877771000006110
+cardioversion,877781000006113,Intern.electrode cardioversion,180327006,877781000006113
+cardioversion,2930321000006119,Atrial cardioversion,26879000,44974018
+cardioversion,4694401000006110,Internal cardioversion,180327006,278926017
+cardioversion,5294031000006115,Cardioversion,250980009,374109018
+cardioversion,7066931000006115,Biphasic cardioversion procedure,426961001,2676128010
+cardioversion,7232841000006117,Cardioversion using medication,440142000,2793904013
+cardioversion,8301871000006113,Unsuccessful direct current cardioversion,868391000000107,2244341000000114
+cardioversion,8301881000006111,Unsuccessful electrical cardioversion,868391000000107,2244351000000112
+catheter ablation,1686211000000116,Percutaneous radiofrequency ablation of epicardium,609233003,2958816014
+catheter ablation,2790601000006119,Catheter ablation of tissue of heart,18286008,30881015
+catheter ablation,3076931000006116,Catheter ablation of lesion of heart,35823001,59752012
+catheter ablation,7162341000006118,Cardiac radiofrequency ablation using ultrasound guidance,432545004,2767863013
+catheter ablation,7175421000006115,Cardiac ablation using fluoroscopy guidance,433172009,2766276016
+catheter ablation,7175441000006110,Cardiac ablation,433172009,706321000000113
+catheter ablation,7484751000006110,Catheter ablation of arrhythmogenic focus,473229000,2956301012
+catheter ablation,7484761000006112,Catheter ablation for cardiac arrhythmia,473229000,2956223014
+catheter ablation,8283101000006118,Thoracoscopic epicardial radiofrequency ablation,841601000000108,2183501000000111
