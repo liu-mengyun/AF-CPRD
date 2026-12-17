@@ -1,0 +1,1771 @@
+category,medcodeid,term,cleansedreadcode,snomedctconceptid
+alcohol,5886961000006112,Abstinent alcoholic,"",300939009
+alcohol,17390014,Acute alcoholic hepatitis,J611.00,9953008
+alcohol,295127018,Acute alcoholic intoxication in alcoholism,E230.00,191802004
+alcohol,295132017,Acute alcoholic intoxication in alcoholism NOS,E230z00,191802004
+alcohol,295131012,"Acute alcoholic intoxication in remission, in alcoholism",E230300,191806001
+alcohol,295128011,"Acute alcoholic intoxication, unspecified, in alcoholism",E230000,191802004
+alcohol,397791000006118,Alcohol amnestic disorder,Eu10600,73097000
+alcohol,476361000006114,Alcohol amnestic syndrome,E011.00,69482004
+alcohol,294664016,Alcohol amnestic syndrome NOS,E011z00,73097000
+alcohol,295136019,Alcohol dependence,E231000,66590003
+alcohol,2358251000000115,Alcohol dependence resolved,2126C00,918321000000104
+alcohol,500478011,Alcohol dependence syndrome,E23..00,66590003
+alcohol,295144019,Alcohol dependence syndrome NOS,E23z.00,66590003
+alcohol,295126010,Alcohol dependence with acute alcoholic intoxication,E230.11,191802004
+alcohol,8088751000006117,Alcohol dependence with alcohol induced disorder,"",288031000119105
+alcohol,2549849017,Alcohol induced hallucinations,1B1c.00,417633001
+alcohol,606991000000117,Alcohol misuse,136W.00,15167005
+alcohol,476701000006114,Alcohol myopathy,F394100,19303008
+alcohol,15079111000006113,Alcohol withdrawal,"",191480000
+alcohol,15243013,Alcohol withdrawal delirium,E010.00,8635005
+alcohol,294669014,Alcohol withdrawal hallucinosis,E013.00,191476005
+alcohol,294674018,Alcohol withdrawal syndrome,E01y000,191480000
+alcohol,5981291000006110,Alcohol withdrawal-induced convulsion,"",308742005
+alcohol,315091000000117,Alcohol withdrawal-induced seizure,Eu10800,308742005
+alcohol,353687012,Alcohol-induced acute pancreatitis,J670800,235942001
+alcohol,5887581000006113,Alcohol-induced cerebellar ataxia,"",300992002
+alcohol,353698013,Alcohol-induced chronic pancreatitis,J671000,235952002
+alcohol,14799371000006117,Alcohol-induced organic mental disorder,"",1234783007
+alcohol,295765017,Alcohol-induced organic mental disorder,Eu10.00,29212009
+alcohol,7309181000006113,Alcohol-induced pancreatitis,"",445507008
+alcohol,14103017,Alcohol-induced polyneuropathy,F375.00,7916009
+alcohol,356292013,Alcohol-induced pseudo-Cushing's syndrome,C150500,237738005
+alcohol,397621000006111,Alcohol-induced psychosis,Eu10500,42344001
+alcohol,476741000006111,Alcohol-induced psychosis,E01..00,42344001
+alcohol,4978041000006118,Alcoholic,"",228281002
+alcohol,3630171000006111,Alcoholic amnestic syndrome,"",69482004
+alcohol,138527014,Alcoholic cardiomyopathy,G555.00,83521008
+alcohol,14798871000006119,Alcoholic cardiomyopathy,"",1234750000
+alcohol,6221531000006118,Alcoholic cerebellar degeneration,"",361273006
+alcohol,6947461000006115,Alcoholic cirrhosis,"",420054005
+alcohol,476611000006116,Alcoholic cirrhosis of liver,J612.00,420054005
+alcohol,346929012,Alcoholic dementia,E012.11,281004
+alcohol,297011014,Alcoholic encephalopathy,F11x011,192811002
+alcohol,83834016,Alcoholic fatty liver,J610.00,50325005
+alcohol,353594015,Alcoholic fibrosis and sclerosis of liver,J612000,235880004
+alcohol,4525015,Alcoholic gastritis,J153.00,2043009
+alcohol,362951000006110,Alcoholic hallucinosis,Eu10511,7052005
+alcohol,353595019,Alcoholic hepatic failure,J613000,235881000
+alcohol,353587018,Alcoholic hepatitis,J617.00,235875008
+alcohol,6947471000006110,Alcoholic liver cirrhosis,"",420054005
+alcohol,303399018,Alcoholic liver damage,J613.00,41309000
+alcohol,886501000006115,Alcoholic liver damage NOS,J613.99,589511000000102
+alcohol,3165681000006118,Alcoholic liver disease,"",41309000
+alcohol,7309201000006114,Alcoholic pancreatitis,"",445507008
+alcohol,294672019,Alcoholic paranoia,E015.00,191478006
+alcohol,2626161000006111,Alcoholic peripheral neuropathy,"",7916009
+alcohol,2626141000006112,Alcoholic polyneuropathy,"",7916009
+alcohol,294676016,Alcoholic psychosis NOS,E01z.00,42344001
+alcohol,12031691000006112,Alcoholic steatohepatitis,"",765482002
+alcohol,3315041000006111,Alcoholic steatosis,"",50325005
+alcohol,12878014,Alcoholism,E23..11,66590003
+alcohol,2614651000006115,Alcoholism,"",7200002
+alcohol,3630161000006116,Amnesic syndrome due to alcohol,"",69482004
+alcohol,478046010,Cerebellar ataxia due to alcoholism,F144000,361272001
+alcohol,542611000006114,Cerebral degeneration due to alcoholism,F11x000,192811002
+alcohol,294668018,Chronic alcoholic brain syndrome,E012000,191475009
+alcohol,451124014,Chronic alcoholic hepatitis,J617000,307757001
+alcohol,110629012,Chronic alcoholism,E231.00,66590003
+alcohol,295143013,Chronic alcoholism NOS,E231z00,66590003
+alcohol,295142015,Chronic alcoholism in remission,E231300,191813001
+alcohol,14799161000006114,Cognitive impairment caused by alcohol,"",1234774002
+alcohol,14799151000006112,Cognitive impairment caused by ethanol,"",1234774002
+alcohol,295129015,Continuous acute alcoholic intoxication in alcoholism,E230100,191804003
+alcohol,295139014,Continuous chronic alcoholism,E231100,191811004
+alcohol,507053019,DTs - delirium tremens,E010.11,8635005
+alcohol,15244019,Delirium tremens,E010.12,8635005
+alcohol,2502971000006115,Dementia associated with alcoholism,"",281004
+alcohol,3859091000006114,Dilated cardiomyopathy secondary to alcohol,"",83521008
+alcohol,502016018,Dipsomania,E231.11,7200002
+alcohol,295130013,Episodic acute alcoholic intoxication in alcoholism,E230200,191805002
+alcohol,295141010,Episodic chronic alcoholism,E231200,191812006
+alcohol,940781000006116,Evidence of alcohol withdrawal,"",940781000006100
+alcohol,251626014,H/O: alcoholism,1462.00,161466001
+alcohol,394681000006119,Korsakoff's psychosis,Eu10611,69482004
+alcohol,753331000006118,Korsakov alcoholic psychosis,E011000,69482004
+alcohol,294662017,Korsakov's alcoholic psychosis with peripheral neuritis,E011100,191471000
+alcohol,1975461000006114,"Mental & behav dis due to use alcohol: psychotic disorder, mixed","",1975461000006105
+alcohol,1975291000006117,"Mental & behav dis due to use alcohol: psychotic disorder, predominantly hallucinatory","",1975291000006101
+alcohol,1976071000006119,"Mental & behav dis due to use alcohol: resid & late-onset psychot dis, other persisting cognitive impairment","",1976071000006103
+alcohol,1975541000006111,"Mental & behav dis due to use alcohol: resid & late-onset psychot dis, personality or behaviour disorder","",1975541000006107
+alcohol,1974111000006117,"Mental and behav dis due to use alcohol: dependence syndr, continuous use","",1974111000006101
+alcohol,1973701000006119,"Mental and behav dis due to use alcohol: dependence syndr, currently abstinent","",1973701000006103
+alcohol,1974021000006112,"Mental and behav dis due to use alcohol: dependence syndr, currently abstinent, but receiving treatment with aversive or blocking drugs","",1974021000006108
+alcohol,1974071000006113,"Mental and behav dis due to use alcohol: dependence syndr, currently using the substance [active dependence]","",1974071000006109
+alcohol,1974141000006118,"Mental and behav dis due to use alcohol: dependence syndr, episodic use [dipsomania]","",1974141000006102
+alcohol,1974191000006110,"Mental and behav dis due to use alcohol: withdrawal state, uncomplicated","",1974191000006106
+alcohol,7706231000006114,Mild alcohol dependence,"",713583005
+alcohol,7725141000006111,Moderate alcohol dependence,"",714829008
+alcohol,453265010,Oesophageal varices in alcoholic cirrhosis of the liver,G852300,309783001
+alcohol,14799351000006110,Organic mental disorder caused by ethanol,"",1234783007
+alcohol,401760017,Other alcoholic dementia,E012.00,281004
+alcohol,882221000006114,Other alcoholic psychoses,E01y.99,623961000000108
+alcohol,294673012,Other alcoholic psychosis,E01y.00,42344001
+alcohol,294675017,Other alcoholic psychosis NOS,E01yz00,42344001
+alcohol,14798821000006115,Psychosis caused by ethanol,"",1231846001
+alcohol,7710581000006113,Severe alcohol dependence,"",713862009
+alcohol,6455201000006114,Substance use treatment: alcohol withdrawal,"",386449006
+alcohol,3890681000006118,Uncomplicated alcohol withdrawal,"",85561006
+alcohol,2834131000006116,Wernicke's disease,"",21007002
+alcohol,35314011,Wernicke's encephalopathy,C253.00,21007002
+alcohol,59951000006113,Wernicke's encephalopathy,C251.11,21007002
+alcohol,501294012,Wernicke-Korsakov syndrome,E011200,69482004
+alcohol,460276013,[V]Personal history of alcoholism,ZV11300,371422002
+alcohol,362921000006118,[X]Alcohol addiction,Eu10211,66590003
+alcohol,362941000006113,[X]Alcoholic dementia NOS,Eu10711,281004
+alcohol,362961000006112,[X]Alcoholic jealousy,Eu10512,42344001
+alcohol,362971000006117,[X]Alcoholic paranoia,Eu10513,42344001
+alcohol,362981000006119,[X]Alcoholic psychosis NOS,Eu10514,42344001
+alcohol,370961000006119,[X]Chronic alcoholic brain syndrome,Eu10712,191475009
+alcohol,370971000006114,[X]Chronic alcoholism,Eu10212,66590003
+alcohol,376451000006113,"[X]Delirium tremens, alcohol induced",Eu10411,8635005
+alcohol,397201000006116,[X]Men & behav dis due alcoh: resid & late-onset psychot dis,Eu10700,42344001
+alcohol,397211000006118,[X]Men & behav dis due alcohl: withdrawl state with delirium,Eu10400,8635005
+alcohol,397241000006119,[X]Men & behav dis due to use alcohol: oth men & behav dis,Eu10y00,29212009
+alcohol,397431000006111,[X]Ment & behav dis due use alcohol: unsp ment & behav dis,Eu10z00,91388009
+alcohol,397801000006117,[X]Mental and behav dis due to use alcohol: dependence syndr,Eu10200,66590003
+alcohol,397811000006119,[X]Mental and behav dis due to use alcohol: withdrawal state,Eu10300,191480000
+alcohol,2911271000006113,acute alcoholism,"",25702006
+alcohol,5086741000006114,ah - alcoholic hepatitis,"",235875008
+alcohol,1894171000006111,alcohol dependence resolved,"",""
+alcohol,4768901000006117,alcohol induced encephalopathy,"",""
+alcohol,2612511000006112,alcohol induced hallucinosis,"",""
+alcohol,3182591000006114,alcohol induced psychosis,"",42344001
+alcohol,3688931000006118,alcohol-induced persisting amnestic disorder,"",""
+alcohol,2502981000006117,alcohol-induced persisting dementia,"",281004
+alcohol,5111821000006113,alcohol-induced pseudo-cushing syndrome,"",""
+alcohol,2612491000006118,alcohol-induced psychotic disorder with hallucinations,"",""
+alcohol,12721711000006110,alcoholic liver damage unspecified,"",""
+alcohol,2806371000006116,alcoholic myopathic syndrome,"",""
+alcohol,2806381000006118,alcoholic myositis,"",""
+alcohol,11922951000006112,alcoholic psychoses,"",""
+alcohol,3182581000006111,alcoholic psychosis,"",42344001
+alcohol,5087751000006113,chronic pancreatitis due to acute alcohol intoxication,"",""
+alcohol,5992721000006114,esophageal varices in alcoholic cirrhosis of the liver,"",""
+alcohol,4763141000006111,korsakov alcoholic psychosis with peripheral neuritis,"",""
+alcohol,3630141000006115,korsakov syndrome - alcoholic,"",69482004
+alcohol,12730491000006117,other alcoholic psychosis,"",""
+alcohol,5111831000006111,pseudo-cushing syndrome due to alcohol,"",""
+alcohol,7275011000006117,AUDIT (alcohol use disorders identification test) score,"",443280005
+alcohol,5547231000006118,AUDIT - Alcohol use disorders identification test,"",273265007
+alcohol,1899461000006113,AUDIT score - freq needs morning alcoholic drink in last year,"",1899461000006109
+alcohol,1899411000006110,AUDIT score - frequency of drinking alcohol,"",1899411000006106
+alcohol,1899491000006117,AUDIT score - injury to self/other as a result of drinking,"",1899491000006101
+alcohol,1899501000006113,AUDIT score - others concerned about drinking/suggest cut down,"",1899501000006109
+alcohol,1899421000006119,AUDIT score - units of alcohol drunk on a typical day,"",1899421000006103
+alcohol,852141000006119,AUDIT score <4 no drinking problem,"",852141000006103
+alcohol,852151000006117,AUDIT score >5 alcohol dependence syndrome,"",852151000006101
+alcohol,852161000006115,AUDIT score >5 alcohol problem drinker,"",852161000006104
+alcohol,1899471000006118,AUDIT score-freq of guilt or remorse after drinking in last year,"",1899471000006102
+alcohol,1899441000006114,AUDIT score-freq unable to stop drinking when started in last yr,"",1899441000006105
+alcohol,12490721000006114,AUDIT-C (Alcohol Use Disorders Identification Test - Consumption) score,"",1084581000000106
+alcohol,1660411000006112,AUDIT-C (Alcohol Use Disorders Identification Test - Consumption) score,38D4.00,763256006
+alcohol,8107561000006116,AUDIT-C questionnaire,"",335811000000106
+alcohol,1899511000006111,AUDIT-C score - frequency of drinking alcohol,"",1899511000006107
+alcohol,1899521000006115,AUDIT-C score - units of alcohol drunk on a typical day,"",1899521000006104
+alcohol,2723861000000110,AUDIT-PC (Alcohol Use Disorders Identification Test - Primary Care) score,"",1087301000000103
+alcohol,851471000006110,Alcohol AUDIT score,"",851471000006106
+alcohol,1659811000006114,Alcohol Use Disorders Identification Test - Piccinelli Consumption score,38D5.00,1087301000000103
+alcohol,2367071000000110,Alcohol Use Disorders Identification Test declined,8IH4.00,922471000000101
+alcohol,1590911000006113,Alcohol screen - alcohol use disorder identification test Piccinelli consumption questions completed,9k18.00,285991000000109
+alcohol,1590881000006113,Alcohol screen - alcohol use disorder identification test completed,9k15.00,285381000000108
+alcohol,1590901000006110,Alcohol screen - alcohol use disorder identification test consumption questions completed,9k17.00,285441000000106
+alcohol,492591000000114,Alcohol screen - fast alcohol screening test completed,9k16.00,285411000000105
+alcohol,11928751000006111,Alcohol use disorder identification test consumption questionnaire,"",335811000000106
+alcohol,11928741000006114,Alcohol use disorders identification test,"",273265007
+alcohol,408548014,Alcohol use disorders identification test score,38D3.00,443280005
+alcohol,12002341000006114,Assessment using AUDIT-C (Alcohol Use Disorders Identification Test - Consumption),"",763302001
+alcohol,8461501000006110,Assessment using AUDIT-C (Alcohol Use Disorders Identification Test - Consumption),"",1084571000000109
+alcohol,8461521000006117,Assessment using FAST (Fast Alcohol Screening Test),"",1084591000000108
+alcohol,7382961000006113,Assessment using alcohol use disorders identification test,"",450760003
+alcohol,538891000000111,FAST (Fast Alcohol Screening Test) score,388u.00,1084601000000102
+alcohol,11928611000006119,FAST - Fast Alcohol Screening Test,"",303471000000106
+alcohol,900461000006110,Accident poison - alcohol NOS,T90z.99,643461000000102
+alcohol,900431000006118,Accident poisoning - alcohol,T90..99,640861000000108
+alcohol,328760018,Accidental poisoning by alcohol,T90z.00,269765000
+alcohol,328737014,"Accidental poisoning by alcohol, NEC",T90..00,269765000
+alcohol,4895571000006112,Accidental poisoning by alcoholic beverage,"",216633005
+alcohol,328738016,Accidental poisoning by alcoholic beverages,T900.00,216633005
+alcohol,328743011,"Accidental poisoning by ethanol, NOS",T901300,269765000
+alcohol,328744017,Accidental poisoning by ethyl alcohol NOS,T901z00,287166006
+alcohol,328739012,Accidental poisoning by other ethyl alcohol and its products,T901.00,242263000
+alcohol,2911291000006114,Acute alcohol intoxication,"",25702006
+alcohol,2658601000006116,Acute alcoholic liver disease,"",9953008
+alcohol,899431000006116,Alcohol NOS - toxic effect,SM0z.99,592581000000100
+alcohol,500729017,Alcohol causing toxic effect,SM0..00,67426006
+alcohol,324489011,Alcohol causing toxic effect NOS,SM0z.00,67426006
+alcohol,362251000006117,Alcohol intoxication,Eu10011,25702006
+alcohol,2796011000006111,Alcohol intoxication delirium,"",18653004
+alcohol,854651000006117,Alcohol overdose,"",854651000006101
+alcohol,3846821000006114,Alcohol poisoning,"",82782008
+alcohol,4978911000006116,Drink driving,"",228354000
+alcohol,294670010,Drunkenness - pathological,E014.11,191477001
+alcohol,1947501000006118,Emergency department attendance related to personal alcohol consumption,9Nz9.00,963261000000108
+alcohol,1234742013,Ethanol causing toxic effect,SM00000,82782008
+alcohol,899421000006119,Ethyl alcohol - toxic effect,SM00.99,82782008
+alcohol,2454281000000112,Hospital attendance related to personal alcohol consumption,9NzA.00,963281000000104
+alcohol,8364771000006117,Injury following alcohol use,"",984801000000105
+alcohol,769451000006111,Intoxication - alcohol,E250.14,25702006
+alcohol,1972151000006110,"Mental & behav dis due to use alcohol: acute intoxication, uncomplicated","",1972151000006106
+alcohol,324488015,Other alcohol causing toxic effect,SM0y.00,67426006
+alcohol,294671014,Pathological alcohol intoxication,E014.00,191477001
+alcohol,649311000006115,Toxic effect of ethyl alcohol,SM00.00,82782008
+alcohol,899411000006110,Toxic effects of alcohol,SM0..99,67426006
+alcohol,360481000006111,[X]Accid pois/expos to alcohol other spec place,U1A9y00,269765000
+alcohol,360621000006110,[X]Accid poison/expos alcohol in street/highway,U1A9400,269765000
+alcohol,361471000006115,[X]Accident poisoning/exposure to alcohol,U1A9.00,269765000
+alcohol,393861000006111,[X]Intentional self poisoning by and exposure to alcohol,U209.00,271982007
+alcohol,391941000006118,"[X]Intentional self poisoning by and exposure to alcohol, occurrence at home",U209000,67426006
+alcohol,391511000006110,"[X]Intentional self poisoning by and exposure to alcohol, occurrence at other specified place",U209y00,67426006
+alcohol,393601000006114,"[X]Intentional self poisoning by and exposure to alcohol, occurrence at unspecified place",U209z00,67426006
+alcohol,393311000006117,"[X]Intentional self poisoning by and exposure to alcohol, occurrence on street and highway",U209400,67426006
+alcohol,397611000006115,[X]Mental & behav dis due to use alcohol: acute intoxication,Eu10000,25702006
+alcohol,421381000006110,"[X]Poisoning by and exposure to alcohol, occurrence at other specified place, undetermined intent",U409y00,67426006
+alcohol,422801000006118,"[X]Poisoning by and exposure to alcohol, undetermined intent",U409.00,67426006
+alcohol,12726971000006110,accidental poisoning by alcohol nos,"",""
+alcohol,12726711000006116,"accidental poisoning by alcohol, nec","",""
+alcohol,12726111000006115,accidental poisoning by other ethyl alcohol and its products,"",""
+alcohol,5513321000006114,accidental poisoning caused by alcohol,"",""
+alcohol,4895591000006113,accidental poisoning caused by alcoholic beverage,"",""
+alcohol,12721931000006119,alcohol causing toxic effect nos,"",""
+alcohol,283559019,Admitted to alcohol detoxification centre,8H35.00,183486001
+alcohol,739501000000112,Advised to contact primary care alcohol worker,8CAv.00,375941000000101
+alcohol,2532939017,Alcohol consumption counselling,9k11.00,413473000
+alcohol,2534258017,Alcohol counselling by other agencies,9k14.00,527961000000108
+alcohol,106878015,Alcohol detoxification,8BA8.00,64297001
+alcohol,13929361000006112,Alcohol detoxification,"",827094004
+alcohol,1779661000006118,Alcohol detoxification declined,"",1779661000006102
+alcohol,2474678017,Alcohol disorder monitoring,66e..00,413130000
+alcohol,2475831000000114,Alcohol harm reduction programme,8BAu.00,720175009
+alcohol,226571000000116,Alcohol misuse enhanced service completed,9k12.00,166471000000105
+alcohol,7613321000006119,Alcohol reduction programme,"",707166002
+alcohol,852381000006110,Alcohol reduction-maintain abstinence,"",852381000006106
+alcohol,3073921000006112,Alcohol rehabilitation,"",35637008
+alcohol,2819381000006112,Alcohol rehabilitation and detoxification,"",20093000
+alcohol,2467301000000111,Alcohol relapse prevention,8BAs.00,968891000000109
+alcohol,251195015,Alcoholics anonymous,13Y8.00,1099951000000107
+alcohol,461112017,Alcoholism counselling,ZV6D600,24165007
+alcohol,283451018,Aversion therapy - alcoholism,8G32.00,183388004
+alcohol,1680121000006110,Brief intervention for excessive alcohol consumption completed,9k1A.00,366371000000105
+alcohol,1704281000006117,Brief intervention for excessive alcohol consumption declined,8IAF.00,379411000000105
+alcohol,3510721000006113,Combined alcohol and drug rehabilitation,"",62213004
+alcohol,750531000000113,Declined referral to specialist alcohol treatment service,8IAJ.00,380861000000109
+alcohol,371501000000110,Delivery of rehabilitation for alcohol addiction,7P22100,231161000000109
+alcohol,3545831000006115,Detoxication psychiatric therapy for alcoholism,"",64297001
+alcohol,1680131000006113,Extended intervention for excessive alcohol consumption completed,9k1B.00,366421000000103
+alcohol,1745961000006111,Extended intervention for excessive alcohol consumption declined,"",1745961000006107
+alcohol,1754191000006119,Extended intervention for excessive alcohol consumption declined,8IAt.00,754831000000102
+alcohol,2364891000000111,Hospital alcohol liaison team report received,9EVD.00,921441000000103
+alcohol,2298341000000114,In-house alcohol detoxification,9NJz.00,892631000000102
+alcohol,3122331000006110,Patient referral for alcoholism rehabilitation,"",38670004
+alcohol,1675391000006112,Referral by community alcohol team,"",1675391000006108
+alcohol,831091000006115,Referral to alcohol abuse team,"",831091000006104
+alcohol,740641000000115,Referral to alcohol brief intervention service,8HkJ.00,376401000000103
+alcohol,831101000006114,Referral to alcohol counsellor,"",831101000006105
+alcohol,8259601000006117,Referral to alcohol misuse clinic,"",809401000000103
+alcohol,12117371000006112,Referral to alcohol misuse service,"",1099141000000106
+alcohol,851931000006116,Referral to alcohol recovery project,"",851931000006100
+alcohol,13770661000006117,Referral to alcoholism rehabilitation service,"",38670004
+alcohol,1484890014,Referral to community alcohol team,8H7p.00,390857005
+alcohol,1746481000000112,Referral to community alcohol team declined,8IEA.00,781191000000101
+alcohol,2549646014,Referral to community drug and alcohol team,8HHe.00,417096006
+alcohol,622961000000116,Referral to specialist alcohol treatment service,8HkG.00,431260004
+alcohol,7264381000006117,Referral to specialist alcohol treatment service declined by patient,"",442444001
+alcohol,2007461000006118,SRH care activity - alcohol brief intervention,"",2007461000006102
+alcohol,8121241000006115,Seen by counsellor for alcohol misuse,"",372501000000100
+alcohol,2716771000000111,Signposting to alcohol misuse service,"",1084171000000100
+alcohol,2419601000000110,Specialist alcohol treatment service signposted,8CdK.00,946101000000100
+alcohol,216585018,Under care of community alcohol team,9NN2.00,135827004
+alcohol,1806211000006115,Unsuccessful attempts to reduce alcohol consumption,"",1806211000006104
+alcohol,2462911000000112,Withdrawn from alcohol detoxification programme,9NgzH00,719340007
+alcohol,12456651000006117,[V]Alcohol rehabilitation,"",471691000000107
+alcohol,460926018,[V]Alcohol rehabilitation,ZV57A00,471691000000107
+alcohol,6841781000006117,alcohol consumption counseling,"",413473000
+alcohol,7798471000006110,alcohol harm reduction program,"",""
+alcohol,7798531000006111,alcohol twelve step program,"",""
+alcohol,2885451000006111,alcoholism counseling,"",""
+alcohol,6841791000006119,counseling about alcohol consumption,"",""
+alcohol,8197801000006118,counselling about alcohol by other agencies,"",""
+alcohol,6841801000006118,counselling about alcohol consumption,"",""
+alcohol,1808601000006116,oatp - outpatient alcohol treatment program,"",""
+alcohol,7308391000006116,Addiction Research Foundation CIWA-A (Clinical Institute Withdrawal Assessment for Alcohol),"",445452008
+alcohol,1901211000006117,Addiction Research Foundation Clinical Institute Withdrawal Assessment for Alcohol,38QE.00,445452008
+alcohol,476431000006112,Alcohol consumption screening,68S..00,171208001
+alcohol,2692396019,Alcohol consumption screening test declined,8IA7.00,428073005
+alcohol,1932921000006118,Alcohol problems questionnaire,"",1932921000006102
+alcohol,2532935011,Alcohol questionnaire completed,9k13.00,413475007
+alcohol,1859551000006117,CAGE score - annoyed by people criticising drinking,"",1859551000006101
+alcohol,1859561000006115,CAGE score - ever felt guilty about drinking,"",1859561000006104
+alcohol,1859541000006119,CAGE score - ever felt should cut down on drinking,"",1859541000006103
+alcohol,1859571000006110,CAGE score - ever needed a drink in morning,"",1859571000006106
+alcohol,1901131000006117,"Clinical Institute Withdrawal of Alcohol Scale, revised score",38QA.00,895841000000104
+alcohol,5647731000006116,Health of the Nation Outcome Scale item 3 - alcohol/drug problem,"",281117004
+alcohol,1994931000006118,HoNOS (Health of the Nation Outcome Scales) for working age adults rating scale 3 - problem drinking or drug-taking,"",979541000000102
+alcohol,8361571000006114,HoNOS (Health of the Nation Outcome Scales) for working age adults rating scale 3 score - problem drinking or drug-taking,"",979661000000102
+alcohol,8362521000006118,HoNOS 65+ (Health of the Nation Outcome Scales 65+) rating scale 3 score - problem-drinking or drug-use,"",980781000000103
+alcohol,1900941000006116,"HoNOSCA-CR (Health of the Nation Outcome Scales for Children and Adolescents - clinician-rated) scale 4 score - alcohol, substance/solvent misuse",38P0300,989821000000100
+alcohol,409424013,SADQ - Severity of alcohol dependence questionnaire,38Dz.11,443504004
+alcohol,461292011,Screening for alcohol abuse,ZV79100,713107002
+alcohol,409423019,Severity of alcohol dependence questionnaire score,38Dz.00,443504004
+alcohol,622791000000112,Single alcohol screening questionnaire,38D2.00,335781000000108
+alcohol,4533151000006116,AI - Alcohol intake,"",160573003
+alcohol,4120321000006111,Abstinent,"",105542008
+alcohol,5886961000006112,Abstinent alcoholic,"",300939009
+alcohol,4978581000006119,Alcohol binge,"",228326007
+alcohol,1221271018,Alcohol consumption,"",160573003
+alcohol,476411000006118,Alcohol consumption NOS,"",160573003
+alcohol,4533141000006118,Alcohol intake,"",160573003
+alcohol,250335018,Alcohol intake above recommended sensible limits,"",160592001
+alcohol,250340014,Alcohol intake within recommended sensible limits,"",160593006
+alcohol,8458781000006110,Alcohol units consumed per day,"",1082631000000102
+alcohol,556651000000116,Alcohol units consumed per week,"",1082641000000106
+alcohol,2502071000006119,Alcohol user,"",219006
+alcohol,4978041000006118,Alcoholic,"",228281002
+alcohol,14147511000006111,Alcoholic beverage intake,"",897148007
+alcohol,4978481000006118,Alcoholic binges exceeding safe amounts,"",228317009
+alcohol,4978471000006116,Alcoholic binges exceeding sensible amounts,"",228316000
+alcohol,4533191000006110,Alcoholic drink intake,"",160573003
+alcohol,14147521000006115,Alcoholic drink intake,"",897148007
+alcohol,250332015,Beer drinker,"",160589000
+alcohol,5003431000006118,Beer intake,"",230085005
+alcohol,342366014,Binge drinker,"",228315001
+alcohol,4978591000006116,Binge drinking,"",228326007
+alcohol,14145901000006110,Cider intake,"",896792007
+alcohol,2502061000006114,Current drinker,"",219006
+alcohol,2502091000006118,Current drinker of alcohol,"",219006
+alcohol,4120381000006110,Current non-drinker of alcohol,"",105542008
+alcohol,4978061000006119,Dependent drinker,"",228281002
+alcohol,4120351000006119,Does not drink alcohol,"",105542008
+alcohol,4978571000006117,Drinking binge,"",228326007
+alcohol,2502081000006116,Drinks alcohol,"",219006
+alcohol,7334601000006116,Drinks alcoholic cider,"",447087000
+alcohol,250333013,Drinks beer and spirits,"",160590009
+alcohol,3913321000006111,Drinks heavily,"",86933000
+alcohol,4977971000006112,Drinks on special occasions,"",228276006
+alcohol,629821000006117,Drinks rarely,"",266917007
+alcohol,8229891000006112,Drinks real ale,"",748381000000102
+alcohol,250334019,Drinks wine,"",160591008
+alcohol,4533171000006114,ETOH - Alcohol intake,"",160573003
+alcohol,4978461000006111,Episodic drinker,"",228315001
+alcohol,14146131000006111,Estimated volume of intake of alcoholic cider in 24 hours,"",896807001
+alcohol,14146231000006117,Estimated volume of intake of beer in 24 hours,"",896812000
+alcohol,14146171000006114,Estimated volume of intake of distilled spirits in 24 hours,"",896809003
+alcohol,14146151000006116,Estimated volume of intake of wine in 24 hours,"",896808006
+alcohol,4533161000006119,Ethanol intake,"",160573003
+alcohol,3843491000006118,Ex-drinker,"",82581004
+alcohol,250324011,Ex-heavy drinker - (7-9u/day),"",160585006
+alcohol,250322010,Ex-light drinker - (1-2u/day),"",160583004
+alcohol,250323017,Ex-moderate drinker - (3-6u/d),"",160584005
+alcohol,5720641000006112,Ex-problem drinker,"",286857004
+alcohol,250321015,Ex-trivial drinker (<1u/day),"",160582009
+alcohol,4533271000006119,Ex-trivial drinker - less than 1 unit/day,"",160582009
+alcohol,4533331000006113,Ex-very heavy drinker - greater than 9 units/day,"",160587003
+alcohol,250329018,Ex-very heavy drinker-(>9u/d),"",160587003
+alcohol,4533451000006113,Excessive alcohol consumption,"",160592001
+alcohol,4533461000006110,Excessive alcohol use,"",160592001
+alcohol,4533431000006118,Excessive ethanol consumption,"",160592001
+alcohol,4977991000006113,Fairly heavy drinker,"",228278007
+alcohol,299081000000114,Harmful alcohol use,"",198431000000105
+alcohol,299061000000117,Hazardous alcohol use,"",198421000000108
+alcohol,144179014,Heavy drinker,"",86933000
+alcohol,250314015,Heavy drinker - 7-9u/day,"",160577002
+alcohol,1738381000000119,Higher risk drinking,"",777651000000101
+alcohol,1738341000000110,Increasing risk drinking,"",777631000000108
+alcohol,14151481000006110,Intake of distilled spirits,"",926322008
+alcohol,4977911000006115,Lifetime non-drinker,"",228274009
+alcohol,13628811000006110,Lifetime non-drinker of alcohol,"",783261004
+alcohol,4977931000006114,Lifetime teetotaller,"",228274009
+alcohol,342320016,Light drinker,"",228277002
+alcohol,250312016,Light drinker - 1-2u/day,"",160575005
+alcohol,1738421000000111,Lower risk drinking,"",777671000000105
+alcohol,73012011,Moderate drinker,"",43783005
+alcohol,250313014,Moderate drinker - 3-6u/day,"",160576006
+alcohol,4120341000006116,Never drinks,"",105542008
+alcohol,217461000000118,Non - drinker,"",105542008
+alcohol,4120371000006112,Non - drinker alcohol,"",105542008
+alcohol,587231000006111,Non drinker alcohol,"",105542008
+alcohol,291352018,Non-drinker alcohol,"",105542008
+alcohol,750721000000118,Number of alcohol units consumed on heaviest drinking day,"",442547005
+alcohol,629811000006113,Occasional drinker,"",228276006
+alcohol,4978031000006111,Problem drinker,"",228281002
+alcohol,47085011,Social drinker,"",28127009
+alcohol,250331010,Spirit drinker,"",160588008
+alcohol,5003461000006110,Spirits intake,"",230088007
+alcohol,250317010,Stopped drinking alcohol,"",160579004
+alcohol,291355016,Teetotaller,"",105542008
+alcohol,397729013,Trivial drinker - <1u/day,"",266917007
+alcohol,9344031000006110,Unhealthy alcohol drinking behavior,"",10939881000119105
+alcohol,9344021000006112,Unhealthy alcohol drinking behaviour,"",10939881000119105
+alcohol,342322012,Very heavy drinker,"",228279004
+alcohol,250316018,Very heavy drinker - >9u/day,"",160578007
+alcohol,4533231000006117,Very heavy drinker - greater than 9 units/day,"",160578007
+alcohol,5003441000006111,Wine intake,"",230086006
+alcohol,4533441000006111,XS - Excessive alcohol consumption,"",160592001
+alcohol,451082013,[V] Alcohol use,"",219006
+alcohol,2740361000006119,AA - Alcohol abuse,"",15167005
+alcohol,5086741000006114,AH - Alcoholic hepatitis,"",235875008
+alcohol,3165691000006115,ALD - Alcoholic liver disease,"",41309000
+alcohol,5886961000006112,Abstinent alcoholic,"",300939009
+alcohol,900461000006110,Accident poison - alcohol NOS,"",643461000000102
+alcohol,900441000006111,Accident poison- ethyl alcohol,"",672521000000104
+alcohol,900451000006113,Accident poison-methyl alcohol,T902.,216640006
+alcohol,900431000006118,Accident poisoning - alcohol,"",640861000000108
+alcohol,5173031000006114,Accidental exposure to alcohol,"",242263000
+alcohol,328760018,Accidental poisoning by alcohol,"",269765000
+alcohol,328737014,"Accidental poisoning by alcohol, NEC","",269765000
+alcohol,4895571000006112,Accidental poisoning by alcoholic beverage,"",216633005
+alcohol,328738016,Accidental poisoning by alcoholic beverages,T900.,216633005
+alcohol,328740014,Accidental poisoning by denatured alcohol,T9010,216635003
+alcohol,328753012,Accidental poisoning by dimethyl carbinol,"",216645001
+alcohol,328743011,"Accidental poisoning by ethanol, NOS","",269765000
+alcohol,328744017,Accidental poisoning by ethyl alcohol NOS,"",287166006
+alcohol,328758015,Accidental poisoning by fusel oil,T904.,216651006
+alcohol,328742018,Accidental poisoning by grain alcohol NOS,"",269765000
+alcohol,328754018,Accidental poisoning by isopropanol,"",216645001
+alcohol,328752019,Accidental poisoning by isopropyl alcohol,T903.,216645001
+alcohol,328757013,Accidental poisoning by isopropyl alcohol NOS,"",216645001
+alcohol,328746015,Accidental poisoning by methanol,"",216640006
+alcohol,328745016,Accidental poisoning by methyl alcohol,T902.,216640006
+alcohol,328751014,Accidental poisoning by methyl alcohol NOS,"",216640006
+alcohol,328741013,Accidental poisoning by methylated spirit,T9011,216636002
+alcohol,328759011,Accidental poisoning by other alcohols,"",269765000
+alcohol,328739012,Accidental poisoning by other ethyl alcohol and its products,"",242263000
+alcohol,328755017,Accidental poisoning by rubbing alcohol substitute,T9032,216648004
+alcohol,328756016,Accidental poisoning by secondary propyl alcohol,"",216645001
+alcohol,328750010,Accidental poisoning by wood alcohol,"",216640006
+alcohol,5722711000006116,Accidental poisoning with ethyl alcohol,"",287166006
+alcohol,14447031000006112,Acute alcohol intoxication,"",1149333003
+alcohol,2911291000006114,Acute alcohol intoxication,"",25702006
+alcohol,17390014,Acute alcoholic hepatitis,9953008; J611.,9953008
+alcohol,295127018,Acute alcoholic intoxication in alcoholism,E230.,191802004
+alcohol,295132017,Acute alcoholic intoxication in alcoholism NOS,E230z,191802004
+alcohol,295131012,"Acute alcoholic intoxication in remission, in alcoholism",E2303,191806001
+alcohol,295128011,"Acute alcoholic intoxication, unspecified, in alcoholism",E2300,191802004
+alcohol,2658601000006116,Acute alcoholic liver disease,"",9953008
+alcohol,13938641000006112,Acute alcoholic myopathy,"",838386008
+alcohol,2911271000006113,Acute alcoholism,"",25702006
+alcohol,7703061000006115,Acute on chronic alcoholic liver disease,"",713370005
+alcohol,7308391000006116,Addiction Research Foundation CIWA-A (Clinical Institute Withdrawal Assessment for Alcohol),"",445452008
+alcohol,1901211000006117,Addiction Research Foundation Clinical Institute Withdrawal Assessment for Alcohol,"",445452008
+alcohol,7309121000006114,Addiction Research Foundation Clinical Institute Withdrawal Assessment for Alcohol score,"",445504001
+alcohol,7587641000006118,Admits alcohol use,"",704197006
+alcohol,283559019,Admitted to alcohol detoxification centre,8H35.,183486001
+alcohol,936001000006111,Advice relating to alcohol consumption,"",281078001
+alcohol,1724531000000116,Advised to abstain from alcohol consumption,"",704106009
+alcohol,739501000000112,Advised to contact primary care alcohol worker,8CAv.,375941000000101
+alcohol,991151000006114,Alcohol NOS - toxic effect,SM0..,67426006
+alcohol,899431000006116,Alcohol NOS - toxic effect,SM0z.,592581000000100
+alcohol,2367071000000110,Alcohol Use Disorders Identification Test declined,"",922471000000101
+alcohol,397881000006114,Alcohol abuse,Eu101,15167005
+alcohol,7240391000006119,Alcohol abuse cessation behavior,"",440652002
+alcohol,6769881000006115,Alcohol abuse control,"",408945004
+alcohol,405461000000114,Alcohol abuse monitoring,66e0.,247721000000109
+alcohol,6769891000006117,Alcohol abuse prevention assessment,"",408946003
+alcohol,6769921000006111,Alcohol abuse prevention education,"",408947007
+alcohol,397791000006118,Alcohol amnestic disorder,Eu106,73097000
+alcohol,476361000006114,Alcohol amnestic syndrome,E011.,69482004
+alcohol,294664016,Alcohol amnestic syndrome NOS,E011z,73097000
+alcohol,1680101000006117,Alcohol assesment declined - enhanced services admin,9k19.,361731000000101
+alcohol,681741000000116,Alcohol assessment declined,9k19.,361731000000101
+alcohol,4722771000006115,Alcohol aversion therapy,"",183388004
+alcohol,4978581000006119,Alcohol binge,"",228326007
+alcohol,500729017,Alcohol causing toxic effect,SM0..,67426006
+alcohol,324489011,Alcohol causing toxic effect NOS,SM0z.,67426006
+alcohol,6841781000006117,Alcohol consumption counseling,"",413473000
+alcohol,2532939017,Alcohol consumption counselling,9k11.,413473000
+alcohol,7067741000006112,Alcohol consumption during pregnancy,"",427013000
+alcohol,2534258017,Alcohol counselling by other agencies,9k14.,527961000000108
+alcohol,295136019,Alcohol dependence,E2310,66590003
+alcohol,2358251000000115,Alcohol dependence resolved,"",918321000000104
+alcohol,500478011,Alcohol dependence syndrome,E23..,66590003
+alcohol,295144019,Alcohol dependence syndrome NOS,E23z.,66590003
+alcohol,295126010,Alcohol dependence with acute alcoholic intoxication,E230.,191802004
+alcohol,8088751000006117,Alcohol dependence with alcohol induced disorder,"",288031000119105
+alcohol,5827361000006119,Alcohol deterrent overdose,"",296295001
+alcohol,1225183017,Alcohol deterrent poisoning,SLH3.,27134008
+alcohol,106878015,Alcohol detoxification,8BA8.,64297001
+alcohol,13929361000006112,Alcohol detoxification,"",827094004
+alcohol,2474678017,Alcohol disorder monitoring,66e..,413130000
+alcohol,4977901000006118,Alcohol drinking behavior,"",228273003
+alcohol,4977891000006117,Alcohol drinking behaviour,"",228273003
+alcohol,2612481000006116,Alcohol hallucinosis,"",7052005
+alcohol,2475831000000114,Alcohol harm reduction programme,8BAu.,720175009
+alcohol,7791901000006117,Alcohol induced disorder,"",719848005
+alcohol,8088741000006119,Alcohol induced disorder co-occurrent and due to alcohol dependence,"",288031000119105
+alcohol,2549849017,Alcohol induced hallucinations,1B1c.,417633001
+alcohol,3182591000006114,Alcohol induced psychosis,"",42344001
+alcohol,6282101000006116,Alcohol intake - finding,"",365967005
+alcohol,250335018,Alcohol intake above recommended sensible limits,"",160592001
+alcohol,7108471000006117,Alcohol intake exceeds recommended daily limit,"",429775004
+alcohol,4064231000006113,Alcohol interaction with drug,"",95906008
+alcohol,362251000006117,Alcohol intoxication,Eu100,25702006
+alcohol,2796011000006111,Alcohol intoxication delirium,"",18653004
+alcohol,464381000006118,Alcohol metabolism modifier adverse reaction,"",292416003
+alcohol,606991000000117,Alcohol misuse,136W.,15167005
+alcohol,226571000000116,Alcohol misuse enhanced service completed,9k12.,166471000000105
+alcohol,236441000000113,Alcohol misuse enhanced services administration,9k1..,166251000000100
+alcohol,476701000006114,Alcohol myopathy,F3941,19303008
+alcohol,3846821000006114,Alcohol poisoning,"",82782008
+alcohol,502017010,Alcohol problem drinking,7200002; E23..,7200002
+alcohol,7613331000006116,Alcohol reduction program,"",707166002
+alcohol,7613321000006119,Alcohol reduction programme,"",707166002
+alcohol,3073921000006112,Alcohol rehabilitation,"",35637008
+alcohol,2819381000006112,Alcohol rehabilitation and detoxification,"",20093000
+alcohol,2467301000000111,Alcohol relapse prevention,8BAs.,968891000000109
+alcohol,8220581000006118,Alcohol related harm,"",719501000000103
+alcohol,6047161000006116,Alcohol related optic neuropathy,"",314539001
+alcohol,2485391000000114,Alcohol twelve step programme,8BAw.,720178006
+alcohol,15079111000006113,Alcohol withdrawal,"",191480000
+alcohol,15243013,Alcohol withdrawal delirium,8635005; E010.,8635005
+alcohol,294669014,Alcohol withdrawal hallucinosis,E013.,191476005
+alcohol,7104281000006114,Alcohol withdrawal scale,"",429501006
+alcohol,7298241000006111,Alcohol withdrawal scale score,"",444810000
+alcohol,294674018,Alcohol withdrawal syndrome,E01y0,191480000
+alcohol,7849271000006113,Alcohol withdrawal with perceptual disturbances and seizures,"",723926008
+alcohol,15072601000006111,Alcohol withdrawal without complication,"",85561006
+alcohol,5981291000006110,Alcohol withdrawal-induced convulsion,"",308742005
+alcohol,315091000000117,Alcohol withdrawal-induced seizure,Eu108,308742005
+alcohol,353687012,Alcohol-induced acute pancreatitis,J6708,235942001
+alcohol,5887581000006113,Alcohol-induced cerebellar ataxia,"",300992002
+alcohol,353698013,Alcohol-induced chronic pancreatitis,J6710,235952002
+alcohol,478024019,Alcohol-induced epilepsy,F25B.,361268000
+alcohol,5110231000006116,Alcohol-induced hypoglycaemia,"",237641009
+alcohol,5110241000006114,Alcohol-induced hypoglycemia,"",237641009
+alcohol,295765017,Alcohol-induced organic mental disorder,Eu10.,29212009
+alcohol,14799371000006117,Alcohol-induced organic mental disorder,"",1234783007
+alcohol,7309181000006113,Alcohol-induced pancreatitis,"",445507008
+alcohol,2502981000006117,Alcohol-induced persisting dementia,"",281004
+alcohol,14103017,Alcohol-induced polyneuropathy,7916009; F375.,7916009
+alcohol,356292013,Alcohol-induced pseudo-Cushing's syndrome,C1505,237738005
+alcohol,476741000006111,Alcohol-induced psychosis,E01..,42344001
+alcohol,397621000006111,Alcohol-induced psychosis,Eu105,42344001
+alcohol,14798841000006110,Alcohol-induced psychosis,"",1231846001
+alcohol,2969641000006116,Alcohol-related disorder,"",29212009
+alcohol,6221451000006112,Alcohol-related fit,"",361267005
+alcohol,7858041000006119,Alcohol-related neurological disorder,"",724574008
+alcohol,4978041000006118,Alcoholic,"",228281002
+alcohol,3630171000006111,Alcoholic amnestic syndrome,"",69482004
+alcohol,4978481000006118,Alcoholic binges exceeding safe amounts,"",228317009
+alcohol,4978471000006116,Alcoholic binges exceeding sensible amounts,"",228316000
+alcohol,138527014,Alcoholic cardiomyopathy,G555.,83521008
+alcohol,14798871000006119,Alcoholic cardiomyopathy,"",1234750000
+alcohol,6221531000006118,Alcoholic cerebellar degeneration,"",361273006
+alcohol,6221541000006111,Alcoholic cerebellar degeneration syndrome,"",361273006
+alcohol,6947461000006115,Alcoholic cirrhosis,"",420054005
+alcohol,476611000006116,Alcoholic cirrhosis of liver,J612.,420054005
+alcohol,346929012,Alcoholic dementia,281004; E012.,281004
+alcohol,297011014,Alcoholic encephalopathy,F11x0,192811002
+alcohol,83834016,Alcoholic fatty liver,J610.,50325005
+alcohol,3315061000006110,Alcoholic fatty liver disease,"",50325005
+alcohol,353594015,Alcoholic fibrosis and sclerosis of liver,J6120,235880004
+alcohol,7821641000006116,Alcoholic fibrosis of liver,"",721710005
+alcohol,4525015,Alcoholic gastritis,2043009; J153.,2043009
+alcohol,362951000006110,Alcoholic hallucinosis,7052005; Eu105,7052005
+alcohol,353595019,Alcoholic hepatic failure,J6130,235881000
+alcohol,353587018,Alcoholic hepatitis,J617.,235875008
+alcohol,3402361000006113,Alcoholic ketoacidosis,"",55571001
+alcohol,6947471000006110,Alcoholic liver cirrhosis,"",420054005
+alcohol,303399018,Alcoholic liver damage,J613.,41309000
+alcohol,886501000006115,Alcoholic liver damage NOS,J613.,589511000000102
+alcohol,3165681000006118,Alcoholic liver disease,"",41309000
+alcohol,5612351000006115,Alcoholic macrocytosis,"",278363000
+alcohol,7309201000006114,Alcoholic pancreatitis,"",445507008
+alcohol,294672019,Alcoholic paranoia,E015.,191478006
+alcohol,2626161000006111,Alcoholic peripheral neuropathy,"",7916009
+alcohol,2626141000006112,Alcoholic polyneuropathy,"",7916009
+alcohol,3182581000006111,Alcoholic psychosis,"",42344001
+alcohol,294676016,Alcoholic psychosis NOS,E01z.,42344001
+alcohol,12031691000006112,Alcoholic steatohepatitis,"",765482002
+alcohol,3315041000006111,Alcoholic steatosis,"",50325005
+alcohol,251195015,Alcoholics anonymous,13Y8.,1099951000000107
+alcohol,12878014,Alcoholism,E23..,66590003
+alcohol,2614651000006115,Alcoholism,"",7200002
+alcohol,461112017,Alcoholism counselling,ZV6D6,24165007
+alcohol,5564291000006118,Alcoholism detoxication centre,"",274517002
+alcohol,3630161000006116,Amnesic syndrome due to alcohol,"",69482004
+alcohol,1235239010,Amyl alcohol causing toxic effect,SM030,87460008
+alcohol,8458711000006115,Ascites due to alcoholic cirrhosis,"",1082601000119104
+alcohol,8315171000006118,"Assessment using CIWA-Ar (Clinical Institute Withdrawal Assessment of Alcohol Scale, revised)","",895811000000100
+alcohol,8315161000006113,"Assessment using Clinical Institute Withdrawal Assessment of Alcohol Scale, revised","",895811000000100
+alcohol,283451018,Aversion therapy - alcoholism,8G32.,183388004
+alcohol,342366014,Binge drinker,136R.,228315001
+alcohol,4978591000006116,Binge drinking,"",228326007
+alcohol,1680121000006110,Brief intervention for excessive alcohol consumption completed,9k1A.,366371000000105
+alcohol,1704281000006117,Brief intervention for excessive alcohol consumption declined,8IAF.,379411000000105
+alcohol,1230738018,Butyl alcohol causing toxic effect,4953006; SM031,4953006
+alcohol,8315221000006112,"CIWA-Ar (Clinical Institute Withdrawal of Alcohol Scale, revised) score","",895841000000104
+alcohol,2533386015,Carer of a person with alcohol misuse,"",413759008
+alcohol,478046010,Cerebellar ataxia due to alcoholism,F1440,361272001
+alcohol,542611000006114,Cerebral degeneration due to alcoholism,F11x0,192811002
+alcohol,5689781000006117,Chronic alcohol abuse,"",284591009
+alcohol,294668018,Chronic alcoholic brain syndrome,E0120,191475009
+alcohol,451124014,Chronic alcoholic hepatitis,J6170,307757001
+alcohol,7700651000006119,Chronic alcoholic liver disease,"",713181003
+alcohol,110629012,Chronic alcoholism,E231.,66590003
+alcohol,295143013,Chronic alcoholism NOS,E231z,66590003
+alcohol,295142015,Chronic alcoholism in remission,E2313,191813001
+alcohol,8048151000006113,Chronic pancreatitis due to chronic alcoholism,"",154211000119108
+alcohol,504762019,Chronic yellow liver atrophy,"",81675001
+alcohol,1901131000006117,"Clinical Institute Withdrawal of Alcohol Scale, revised score","",895841000000104
+alcohol,14799161000006114,Cognitive impairment caused by alcohol,"",1234774002
+alcohol,13943151000006112,Cognitive impairment caused by alcohol,"",840449007
+alcohol,14799151000006112,Cognitive impairment caused by ethanol,"",1234774002
+alcohol,3916281000006114,Combined alcohol and drug detoxification,"",87106005
+alcohol,3510721000006113,Combined alcohol and drug rehabilitation,"",62213004
+alcohol,2881581000006119,Combined alcohol and drug rehabilitation and detoxification,"",23915005
+alcohol,2532946014,Community detoxification registered,9k10.,413897002
+alcohol,295129015,Continuous acute alcoholic intoxication in alcoholism,E2301,191804003
+alcohol,295139014,Continuous chronic alcoholism,E2311,191811004
+alcohol,8367371000006114,Current View Provisional Problem Description item 13 score - drug and alcohol difficulties,"",987371000000102
+alcohol,507053019,DTs - delirium tremens,8635005; E010.,8635005
+alcohol,4978491000006115,Daily drinker,"",228319007
+alcohol,750531000000113,Declined referral to specialist alcohol treatment service,8IAJ.,380861000000109
+alcohol,12618971000006113,Declined to provide information about alcohol use,"",1104551000000109
+alcohol,7967731000006110,Decreased alcohol consumption,"",1161000175101
+alcohol,8041851000006114,Degenerative brain disorder caused by alcohol,"",133301000119102
+alcohol,8041861000006111,Degenerative brain disorder due to alcohol,"",133301000119102
+alcohol,15244019,Delirium tremens,8635005; E010.,8635005
+alcohol,371501000000110,Delivery of rehabilitation for alcohol addiction,7P221,231161000000109
+alcohol,2502971000006115,Dementia associated with alcoholism,"",281004
+alcohol,1235465011,Denatured alcohol causing toxic effect,SM001,89507002
+alcohol,4978061000006119,Dependent drinker,"",228281002
+alcohol,3545831000006115,Detoxication psychiatric therapy for alcoholism,"",64297001
+alcohol,3545841000006113,Detoxication therapy for alcoholism,"",64297001
+alcohol,14798891000006118,Dilated cardiomyopathy caused by alcohol,"",1234750000
+alcohol,3859111000006117,Dilated cardiomyopathy caused by alcohol,"",83521008
+alcohol,3859091000006114,Dilated cardiomyopathy secondary to alcohol,"",83521008
+alcohol,502016018,Dipsomania,7200002; E231.,7200002
+alcohol,480271000000113,Disqualified from driving due to excess alcohol,"",279651000000104
+alcohol,4978571000006117,Drinking binge,"",228326007
+alcohol,4978501000006111,Drinks alcohol daily,"",228319007
+alcohol,3913321000006111,Drinks heavily,"",86933000
+alcohol,342361016,Drinks in morning to get rid of hangover,136Y.,228310006
+alcohol,4064221000006110,Drug interaction with alcohol,"",95906008
+alcohol,2911301000006110,Drunk,"",25702006
+alcohol,346931015,Drunkenness,E250.,25702006
+alcohol,294670010,Drunkenness - pathological,E014.,191477001
+alcohol,240741000006114,Education about alcohol consumption,"",281078001
+alcohol,1947501000006118,Emergency department attendance related to personal alcohol consumption,9Nz9.,963261000000108
+alcohol,8050811000006119,Enhanced service status,"",166581000000108
+alcohol,295130013,Episodic acute alcoholic intoxication in alcoholism,E2302,191805002
+alcohol,295141010,Episodic chronic alcoholism,E2312,191812006
+alcohol,4978461000006111,Episodic drinker,"",228315001
+alcohol,2740351000006116,Ethanol abuse,"",15167005
+alcohol,1234742013,Ethanol causing toxic effect,SM000,82782008
+alcohol,7266731000006111,Ethanol in blood specimen above legal threshold for operating vehicle,"",442669008
+alcohol,899421000006119,Ethyl alcohol - toxic effect,SM00.,82782008
+alcohol,324467012,Ethyl alcohol causing toxic effect NOS,SM00z,82782008
+alcohol,250324011,Ex-heavy drinker - (7-9u/day),"",160585006
+alcohol,4533331000006113,Ex-very heavy drinker - greater than 9 units/day,"",160587003
+alcohol,250329018,Ex-very heavy drinker-(>9u/d),"",160587003
+alcohol,4533451000006113,Excessive alcohol consumption,"",160592001
+alcohol,4533461000006110,Excessive alcohol use,"",160592001
+alcohol,4533431000006118,Excessive ethanol consumption,"",160592001
+alcohol,7650111000006114,Exposure to alcohol,"",709460009
+alcohol,1680131000006113,Extended intervention for excessive alcohol consumption completed,9k1B.,366421000000103
+alcohol,1754191000006119,Extended intervention for excessive alcohol consumption declined,8IAt.,754831000000102
+alcohol,7683281000006111,Facilitation of alcohol abuse recovery,"",711118008
+alcohol,4977991000006113,Fairly heavy drinker,"",228278007
+alcohol,4978991000006114,Feels effect of alcohol at work,"",228358002
+alcohol,8106921000006119,Feels it is not necessary to reduce alcohol consumption,"",334631000000103
+alcohol,7498031000006110,Fetal Alcohol Spectrum Disorder,"",609437000
+alcohol,315571015,Fetal alcohol syndrome,"",205788004
+alcohol,669211000006118,Fetal alcohol syndrome,"",205788004
+alcohol,7650131000006115,Fetal exposure to alcohol,"",709462001
+alcohol,4831771000006110,Fetal or neonatal effect of maternal use of alcohol,"",205791004
+alcohol,5506961000006114,Fetal or neonatal effect of placental or breast transfer of alcohol,"",268796000
+alcohol,315575012,Fetus and newborn affected by maternal use of alcohol,"",205791004
+alcohol,672121000006119,Fetus or neonate affected by placental or breast transfer of alcohol,"",268796000
+alcohol,7821631000006114,Fibrosis of liver caused by alcohol,"",721710005
+alcohol,8242881000006116,Finding of alcohol drinking risk,"",777691000000109
+alcohol,380081000006115,Finding of alcohol in blood,"",274776000
+alcohol,4977871000006118,Finding relating to alcohol drinking behaviour,"",228273003
+alcohol,126721013,Florid cirrhosis,J612.,""
+alcohol,7498021000006112,Foetal Alcohol Spectrum Disorder,"",609437000
+alcohol,4831751000006117,Foetal alcohol syndrome,"",205788004
+alcohol,1231719017,Fusel oil causing toxic effect,SM03.,57346004
+alcohol,324487013,Fusel oil causing toxic effect NOS,SM03z,57346004
+alcohol,324466015,Grain alcohol causing toxic effect,SM002,212807002
+alcohol,251626014,H/O: alcoholism,1462.,161466001
+alcohol,3024491000006118,Hangover,"",32553006
+alcohol,223671000000110,Hangover from alcohol,E250.,32553006
+alcohol,299081000000114,Harmful alcohol use,136T.,198431000000105
+alcohol,2740831000000114,Harmful use of alcohol,"",1094151000000108
+alcohol,299061000000117,Hazardous alcohol use,136S.,198421000000108
+alcohol,817981000006115,Health education - alcohol,"",408947007
+alcohol,144179014,Heavy drinker,136P.,86933000
+alcohol,250314015,Heavy drinker - 7-9u/day,1365.,160577002
+alcohol,7267751000006119,High alcohol level in blood,"",442766007
+alcohol,317636014,High ethanol level in blood,R103.,441685000
+alcohol,1738381000000119,Higher risk drinking,136c.,777651000000101
+alcohol,6354581000006114,History of alcohol abuse,"",371434005
+alcohol,12619041000006111,History of alcohol use,"",1104851000000107
+alcohol,4539891000006115,History of alcoholism,"",161466001
+alcohol,346501000006111,History of substance abuse,ZV113,""
+alcohol,1900941000006116,"HoNOSCA-CR (Health of the Nation Outcome Scales for Children and Adolescents - clinician-rated) scale 4 score - alcohol, substance/solvent misuse","",989821000000100
+alcohol,8368931000006113,"HoNOSCA-SR (Health of the Nation Outcome Scales for Children and Adolescents - self-rated) scale 4 score - alcohol, substance/solvent misuse","",989691000000103
+alcohol,2454281000000112,Hospital attendance related to personal alcohol consumption,9NzA.,963281000000104
+alcohol,2298341000000114,In-house alcohol detoxification,9NJz.,892631000000102
+alcohol,1738341000000110,Increasing risk drinking,"",777631000000108
+alcohol,346930019,Inebriety NOS,E250.,25702006
+alcohol,8364771000006117,Injury following alcohol use,"",984801000000105
+alcohol,769451000006111,Intoxication - alcohol,E250.,25702006
+alcohol,324483012,Isopropanol causing toxic effect,SM021,212813006
+alcohol,324478016,Isopropyl alcohol causing toxic effect,SM02.,212813006
+alcohol,324486016,Isopropyl alcohol causing toxic effect NOS,SM02z,212813006
+alcohol,3630121000006110,Korsakoff psychosis,"",69482004
+alcohol,394681000006119,Korsakoff's psychosis,Eu106,69482004
+alcohol,753331000006118,Korsakov alcoholic psychosis,E0110,69482004
+alcohol,3630151000006118,Korsakov psychosis,"",69482004
+alcohol,3630141000006115,Korsakov syndrome - alcoholic,"",69482004
+alcohol,294662017,Korsakov's alcoholic psychosis with peripheral neuritis,E0111,191471000
+alcohol,2579818016,Laennec's cirrhosis,J612.,""
+alcohol,12112021000006111,Management of alcohol intake,"",440671000124106
+alcohol,263572010,Maternal alcohol abuse,"",169942003
+alcohol,306615012,Maternal care for (suspected) damage to fetus from alcohol,L2553,""
+alcohol,324473013,Methanol causing toxic effect,SM010,212809004
+alcohol,324469010,Methyl alcohol causing toxic effect,SM01.,212809004
+alcohol,324476017,Methyl alcohol causing toxic effect NOS,SM01z,212809004
+alcohol,7706231000006114,Mild alcohol dependence,"",713583005
+alcohol,7725141000006111,Moderate alcohol dependence,"",714829008
+alcohol,250313014,Moderate drinker - 3-6u/day,"",160576006
+alcohol,882531000006110,Non-dependent abuse of alcohol,E250.,268645007
+alcohol,401797010,Nondependent alcohol abuse,E250.,268645007
+alcohol,295255012,Nondependent alcohol abuse NOS,E250z,268645007
+alcohol,295254011,Nondependent alcohol abuse in remission,E2503,191884001
+alcohol,295252010,"Nondependent alcohol abuse, continuous",E2501,191882002
+alcohol,295253017,"Nondependent alcohol abuse, episodic",E2502,191883007
+alcohol,295251015,"Nondependent alcohol abuse, unspecified",E2500,268645007
+alcohol,750721000000118,Number of alcohol units consumed on heaviest drinking day,"",442547005
+alcohol,14146421000006116,Oesophageal varices due to cirrhosis of liver caused by alcohol,"",897005004
+alcohol,453265010,Oesophageal varices in alcoholic cirrhosis of the liver,G8523,309783001
+alcohol,14799351000006110,Organic mental disorder caused by ethanol,"",1234783007
+alcohol,324488015,Other alcohol causing toxic effect,SM0y.,67426006
+alcohol,401760017,Other alcoholic dementia,281004; E012.,281004
+alcohol,882221000006114,Other alcoholic psychoses,E01y.,623961000000108
+alcohol,294673012,Other alcoholic psychosis,E01y.,42344001
+alcohol,294675017,Other alcoholic psychosis NOS,E01yz,42344001
+alcohol,459715013,Pain in lymph nodes after alcohol consumption,"",315226008
+alcohol,294671014,Pathological alcohol intoxication,E014.,191477001
+alcohol,3122331000006110,Patient referral for alcoholism rehabilitation,"",38670004
+alcohol,7849261000006118,Perceptual disturbances and seizures co-occurrent and due to alcohol withdrawal,"",723926008
+alcohol,5689771000006115,Persistent alcohol abuse,"",284591009
+alcohol,4978971000006113,Persistent effect of alcohol,"",228357007
+alcohol,2934661000006111,Poisoning by alcohol deterrent,"",27134008
+alcohol,4978031000006111,Problem drinker,"",228281002
+alcohol,1232941013,Propyl alcohol causing toxic effect,6749002; SM032,6749002
+alcohol,14798821000006115,Psychosis caused by ethanol,"",1231846001
+alcohol,13667221000006114,Psychotic behaviour caused by ingestible alcohol,"",787768005
+alcohol,740641000000115,Referral to alcohol brief intervention service,8HkJ.,376401000000103
+alcohol,8259601000006117,Referral to alcohol misuse clinic,"",809401000000103
+alcohol,12117371000006112,Referral to alcohol misuse service,"",1099141000000106
+alcohol,13770661000006117,Referral to alcoholism rehabilitation service,"",38670004
+alcohol,1484890014,Referral to community alcohol team,8H7p.,390857005
+alcohol,1746481000000112,Referral to community alcohol team declined,8IEA.,781191000000101
+alcohol,2549646014,Referral to community drug and alcohol team,"",417096006
+alcohol,7680571000006116,Referral to community service,"",710915002
+alcohol,1926131000006117,Referral to mental health services deferred until alcohol misuse resolved,"",933641000000103
+alcohol,622961000000116,Referral to specialist alcohol treatment service,8HkG.,431260004
+alcohol,7264381000006117,Referral to specialist alcohol treatment service declined by patient,"",442444001
+alcohol,2668926019,Rubbing alcohol causing toxic effect,SM022,212813006
+alcohol,7278531000006111,SADQ (severity of alcohol dependence questionnaire) score,"",443504004
+alcohol,409424013,SADQ - Severity of alcohol dependence questionnaire,38Dz.,443504004
+alcohol,11929541000006113,SADQ - Severity of alcohol dependence questionnaire,"",273799006
+alcohol,13996301000006113,Seen by community alcohol team,"",1325551000000109
+alcohol,8121241000006115,Seen by counsellor for alcohol misuse,"",372501000000100
+alcohol,7229341000006119,Self-monitoring of alcohol intake,"",439903005
+alcohol,7710581000006113,Severe alcohol dependence,"",713862009
+alcohol,11929551000006110,Severity of alcohol dependence questionnaire,"",273799006
+alcohol,409423019,Severity of alcohol dependence questionnaire score,38Dz.,443504004
+alcohol,2716771000000111,Signposting to alcohol misuse service,"",1084171000000100
+alcohol,12618991000006114,Signposting to drug and alcohol support service,"",1104571000000100
+alcohol,2419601000000110,Specialist alcohol treatment service signposted,"",946101000000100
+alcohol,6455201000006114,Substance use treatment: alcohol withdrawal,"",386449006
+alcohol,355467015,Suspected foetal damage from maternal alcohol,"",609418009
+alcohol,7497781000006112,Suspected foetal damage from maternal alcohol addiction,"",609424003
+alcohol,7518471000006113,Thrombocytopaenia caused by alcohol,"",699208000
+alcohol,7518451000006115,Thrombocytopaenia due to alcohol,"",699208000
+alcohol,325596018,Toxic effect of alcohol,SyuG0,67426006
+alcohol,649311000006115,Toxic effect of ethyl alcohol,SM00.,82782008
+alcohol,324480010,Toxic effect of isopropyl alcohol,SM020,212813006
+alcohol,15023211000006116,Toxic effect of substance with alcohol structure,"",1255413004
+alcohol,899411000006110,Toxic effects of alcohol,SM0..,67426006
+alcohol,3890681000006118,Uncomplicated alcohol withdrawal,"",85561006
+alcohol,216585018,Under care of community alcohol team,9NN2.,135827004
+alcohol,9344031000006110,Unhealthy alcohol drinking behavior,"",10939881000119105
+alcohol,9344021000006112,Unhealthy alcohol drinking behaviour,"",10939881000119105
+alcohol,4978811000006111,Use of stratagems to control drinking,"",228345003
+alcohol,342322012,Very heavy drinker,136Q.,228279004
+alcohol,250316018,Very heavy drinker - >9u/day,1366.,160578007
+alcohol,4533231000006117,Very heavy drinker - greater than 9 units/day,"",160578007
+alcohol,2834151000006111,Wernicke disease,"",21007002
+alcohol,2834131000006116,Wernicke's disease,"",21007002
+alcohol,35314011,Wernicke's encephalopathy,C253.,21007002
+alcohol,59951000006113,Wernicke's encephalopathy,"",21007002
+alcohol,3630091000006111,Wernicke-Korsakoff syndrome,"",69482004
+alcohol,501294012,Wernicke-Korsakov syndrome,E0112,69482004
+alcohol,7785371000006113,Withdrawn from alcohol detoxification program,"",719340007
+alcohol,2462911000000112,Withdrawn from alcohol detoxification programme,9NgzH,719340007
+alcohol,324474019,Wood alcohol causing toxic effect,SM011,212809004
+alcohol,4533441000006111,XS - Excessive alcohol consumption,"",160592001
+alcohol,8189681000006117,[D]Alcohol blood elevated,"",502401000000108
+alcohol,460926018,[V]Alcohol rehabilitation,ZV57A,471691000000107
+alcohol,12456651000006117,[V]Alcohol rehabilitation,"",471691000000107
+alcohol,460276013,[V]Personal history of alcoholism,ZV113,""
+alcohol,350971000006112,[X] Adverse reaction to alcohol deterrents,U60H3,292416003
+alcohol,359811000006119,[X]Acc pois/expos alcohol indust/construct area,U1A96,269765000
+alcohol,359981000006119,[X]Acc poison/expos alcohol school/pub admin area,U1A92,269765000
+alcohol,360371000006117,[X]Accid pois/expos alcohol in sport/athletic area,U1A93,269765000
+alcohol,360481000006111,[X]Accid pois/expos to alcohol other spec place,U1A9y,269765000
+alcohol,360621000006110,[X]Accid poison/expos alcohol in street/highway,U1A94,269765000
+alcohol,360631000006113,[X]Accid poison/expos alcohol trade/service area,U1A95,269765000
+alcohol,360881000006113,[X]Accid poison/expos to alcohol at res institut,U1A91,269765000
+alcohol,360891000006111,[X]Accid poison/expos to alcohol unspecif place,U1A9z,269765000
+alcohol,361191000006110,[X]Accident poison/exposure to alcohol at home,U1A90,269765000
+alcohol,361201000006113,[X]Accident poison/exposure to alcohol on farm,U1A97,269765000
+alcohol,361471000006115,[X]Accident poisoning/exposure to alcohol,U1A9.,269765000
+alcohol,362921000006118,[X]Alcohol addiction,Eu102,66590003
+alcohol,362931000006115,[X]Alcohol deterrents caus adverse effects in therapeut use,U60H3,292416003
+alcohol,362941000006113,[X]Alcoholic dementia NOS,281004; Eu107,281004
+alcohol,362961000006112,[X]Alcoholic jealousy,Eu105,42344001
+alcohol,362971000006117,[X]Alcoholic paranoia,Eu105,42344001
+alcohol,362981000006119,[X]Alcoholic psychosis NOS,Eu105,42344001
+alcohol,370961000006119,[X]Chronic alcoholic brain syndrome,Eu107,191475009
+alcohol,370971000006114,[X]Chronic alcoholism,Eu102,66590003
+alcohol,376451000006113,"[X]Delirium tremens, alcohol induced",8635005; Eu104,8635005
+alcohol,377081000006114,[X]Dipsomania,Eu102,66590003
+alcohol,379971000006119,[X]Evid alch invl detrm by levl intox alch invl not oth spec,"",25702006
+alcohol,379981000006116,[X]Evid alcoh invl determ by levl intox very sev alcoh intox,U813.,25702006
+alcohol,379991000006118,[X]Evid alcoh invol determ by level of intox mod alcoh intox,"",25702006
+alcohol,380001000006112,[X]Evid alcoh invol determ by level of intox sev alcoh intox,U812.,25702006
+alcohol,380011000006110,[X]Evid alcoh invol determ by levl of intox mild alcoh intox,"",25702006
+alcohol,380021000006119,[X]Evid alcoh invol detrm by pres alcoh in bld levl not spec,"",25702006
+alcohol,380031000006116,[X]Evid of alcohol involv determind by level of intoxication,"",25702006
+alcohol,380041000006114,[X]Eviden alcoh involv blood alcoh level 240mg/100ml or more,U808.,442669008
+alcohol,380051000006111,[X]Eviden of alcoh involv blood alcoh level 100-119mg/100ml,U805.,442669008
+alcohol,380061000006113,[X]Eviden of alcoh involv blood alcoh level 120-199mg/100ml,U806.,442669008
+alcohol,380071000006118,[X]Eviden of alcoh involv blood alcoh level 200-239mg/100ml,U807.,442669008
+alcohol,380091000006117,[X]Eviden of alcohl involv blood alcohl level 20-39mg/100ml,"",441685000
+alcohol,380101000006111,[X]Eviden of alcohl involv blood alcohl level 40-59mg/100ml,"",441685000
+alcohol,380111000006114,[X]Eviden of alcohl involv blood alcohl level 60-79mg/100ml,"",441685000
+alcohol,380121000006118,[X]Eviden of alcohl involv blood alcohl level 80-99mg/100ml,U804.,442669008
+alcohol,380131000006115,[X]Evidence of alcohl involv determin by blood alcohl level,"",441685000
+alcohol,393861000006111,[X]Intentional self poisoning by and exposure to alcohol,U209.,""
+alcohol,391941000006118,"[X]Intentional self poisoning by and exposure to alcohol, occurrence at home",U2090,67426006
+alcohol,391351000006115,"[X]Intentional self poisoning by and exposure to alcohol, occurrence at industrial and construction area",U2096,67426006
+alcohol,391511000006110,"[X]Intentional self poisoning by and exposure to alcohol, occurrence at other specified place",U209y,67426006
+alcohol,391521000006119,"[X]Intentional self poisoning by and exposure to alcohol, occurrence at school, other institution and public administrative area",U2092,67426006
+alcohol,391501000006112,"[X]Intentional self poisoning by and exposure to alcohol, occurrence at sports and athletics area",U2093,67426006
+alcohol,393321000006113,"[X]Intentional self poisoning by and exposure to alcohol, occurrence at trade and service area",U2095,67426006
+alcohol,393601000006114,"[X]Intentional self poisoning by and exposure to alcohol, occurrence at unspecified place",U209z,67426006
+alcohol,393591000006118,"[X]Intentional self poisoning by and exposure to alcohol, occurrence in residential institution",U2091,67426006
+alcohol,391951000006116,"[X]Intentional self poisoning by and exposure to alcohol, occurrence on farm",U2097,67426006
+alcohol,393311000006117,"[X]Intentional self poisoning by and exposure to alcohol, occurrence on street and highway",U2094,67426006
+alcohol,397201000006116,[X]Men & behav dis due alcoh: resid & late-onset psychot dis,Eu107,42344001
+alcohol,397211000006118,[X]Men & behav dis due alcohl: withdrawl state with delirium,8635005; Eu104,8635005
+alcohol,397241000006119,[X]Men & behav dis due to use alcohol: oth men & behav dis,Eu10y,29212009
+alcohol,397431000006111,[X]Ment & behav dis due use alcohol: unsp ment & behav dis,Eu10z,""
+alcohol,397611000006115,[X]Mental & behav dis due to use alcohol: acute intoxication,Eu100,25702006
+alcohol,397801000006117,[X]Mental and behav dis due to use alcohol: dependence syndr,Eu102,66590003
+alcohol,397811000006119,[X]Mental and behav dis due to use alcohol: withdrawal state,Eu103,191480000
+alcohol,422121000006117,"[X]Poisoning by and exposure to alcohol, occurrence at home, undetermined intent",U4090,67426006
+alcohol,422381000006116,"[X]Poisoning by and exposure to alcohol, occurrence at industrial and construction area, undetermined intent",U4096,67426006
+alcohol,421381000006110,"[X]Poisoning by and exposure to alcohol, occurrence at other specified place, undetermined intent",U409y,67426006
+alcohol,420991000006116,"[X]Poisoning by and exposure to alcohol, occurrence at school, other institution and public administrative area, undetermined intent",U4092,67426006
+alcohol,420981000006119,"[X]Poisoning by and exposure to alcohol, occurrence at sports and athletics area, undetermined intent",U4093,67426006
+alcohol,421531000006115,"[X]Poisoning by and exposure to alcohol, occurrence at trade and service area, undetermined intent",U4095,67426006
+alcohol,421801000006113,"[X]Poisoning by and exposure to alcohol, occurrence at unspecified place, undetermined intent",U409z,67426006
+alcohol,421791000006112,"[X]Poisoning by and exposure to alcohol, occurrence in residential institution, undetermined intent",U4091,67426006
+alcohol,422131000006119,"[X]Poisoning by and exposure to alcohol, occurrence on farm, undetermined intent",U4097,67426006
+alcohol,421521000006118,"[X]Poisoning by and exposure to alcohol, occurrence on street and highway, undetermined intent",U4094,67426006
+alcohol,422801000006118,"[X]Poisoning by and exposure to alcohol, undetermined intent",U409.,67426006
+alcohol,973071000006111,** Responding to drug & alcohol problems in the community,"",""
+alcohol,1808611000006118,AREP - Alcohol rehabilitation education program,"",""
+alcohol,852151000006117,AUDIT score >5 alcohol dependence syndrome,"",""
+alcohol,852161000006115,AUDIT score >5 alcohol problem drinker,"",""
+alcohol,17390014,Acute alcoholic hepatitis,"",""
+alcohol,295127018,Acute alcoholic intoxication in alcoholism,"",""
+alcohol,295132017,Acute alcoholic intoxication in alcoholism NOS,"",""
+alcohol,295131012,"Acute alcoholic intoxication in remission, in alcoholism","",""
+alcohol,295128011,"Acute alcoholic intoxication, unspecified, in alcoholism","",""
+alcohol,283559019,Admitted to alcohol detoxification centre,"",""
+alcohol,936001000006111,Advice relating to alcohol consumption,"",""
+alcohol,739501000000112,Advised to contact primary care alcohol worker,"",""
+alcohol,899431000006116,Alcohol NOS - toxic effect,"",""
+alcohol,991151000006114,Alcohol NOS - toxic effect,"",""
+alcohol,397881000006114,Alcohol abuse,"",""
+alcohol,405461000000114,Alcohol abuse monitoring,"",""
+alcohol,397791000006118,Alcohol amnestic disorder,"",""
+alcohol,476361000006114,Alcohol amnestic syndrome,"",""
+alcohol,294664016,Alcohol amnestic syndrome NOS,"",""
+alcohol,500729017,Alcohol causing toxic effect,"",""
+alcohol,1221271018,Alcohol consumption,"",""
+alcohol,476411000006118,Alcohol consumption NOS,"",""
+alcohol,2532939017,Alcohol consumption counselling,"",""
+alcohol,2534258017,Alcohol counselling by other agencies,"",""
+alcohol,295136019,Alcohol dependence,"",""
+alcohol,2358251000000115,Alcohol dependence resolved,"",""
+alcohol,500478011,Alcohol dependence syndrome,"",""
+alcohol,295144019,Alcohol dependence syndrome NOS,"",""
+alcohol,295126010,Alcohol dependence with acute alcoholic intoxication,"",""
+alcohol,1225183017,Alcohol deterrent poisoning,"",""
+alcohol,106878015,Alcohol detoxification,"",""
+alcohol,1779661000006118,Alcohol detoxification declined,"",""
+alcohol,2474678017,Alcohol disorder monitoring,"",""
+alcohol,2475831000000114,Alcohol harm reduction programme,"",""
+alcohol,2549849017,Alcohol induced hallucinations,"",""
+alcohol,476501000006115,Alcohol intake,"",""
+alcohol,250335018,Alcohol intake above recommended sensible limits,"",""
+alcohol,250340014,Alcohol intake within recommended sensible limits,"",""
+alcohol,362251000006117,Alcohol intoxication,"",""
+alcohol,2796011000006111,Alcohol intoxication delirium,"",""
+alcohol,283028013,Alcohol leaflet given,"",""
+alcohol,464381000006118,Alcohol metabolism modifier adverse reaction,"",""
+alcohol,606991000000117,Alcohol misuse,"",""
+alcohol,226571000000116,Alcohol misuse enhanced service completed,"",""
+alcohol,236441000000113,Alcohol misuse enhanced services administration,"",""
+alcohol,476701000006114,Alcohol myopathy,"",""
+alcohol,854651000006117,Alcohol overdose,"",""
+alcohol,502017010,Alcohol problem drinking,"",""
+alcohol,852381000006110,Alcohol reduction-maintain abstinence,"",""
+alcohol,2467301000000111,Alcohol relapse prevention,"",""
+alcohol,2485391000000114,Alcohol twelve step programme,"",""
+alcohol,1989851000006119,Alcohol units consumed in last 48 hours,"",""
+alcohol,556651000000116,Alcohol units consumed per week,"",""
+alcohol,15243013,Alcohol withdrawal delirium,"",""
+alcohol,294669014,Alcohol withdrawal hallucinosis,"",""
+alcohol,294674018,Alcohol withdrawal syndrome,"",""
+alcohol,315091000000117,Alcohol withdrawal-induced seizure,"",""
+alcohol,353687012,Alcohol-induced acute pancreatitis,"",""
+alcohol,353698013,Alcohol-induced chronic pancreatitis,"",""
+alcohol,478024019,Alcohol-induced epilepsy,"",""
+alcohol,295765017,Alcohol-induced organic mental disorder,"",""
+alcohol,14103017,Alcohol-induced polyneuropathy,"",""
+alcohol,356292013,Alcohol-induced pseudo-Cushing's syndrome,"",""
+alcohol,397621000006111,Alcohol-induced psychosis,"",""
+alcohol,476741000006111,Alcohol-induced psychosis,"",""
+alcohol,1808491000006113,Alcohol-related legal or disciplinary problem,"",""
+alcohol,138527014,Alcoholic cardiomyopathy,"",""
+alcohol,476611000006116,Alcoholic cirrhosis of liver,"",""
+alcohol,346929012,Alcoholic dementia,"",""
+alcohol,297011014,Alcoholic encephalopathy,"",""
+alcohol,83834016,Alcoholic fatty liver,"",""
+alcohol,353594015,Alcoholic fibrosis and sclerosis of liver,"",""
+alcohol,4525015,Alcoholic gastritis,"",""
+alcohol,362951000006110,Alcoholic hallucinosis,"",""
+alcohol,353595019,Alcoholic hepatic failure,"",""
+alcohol,353587018,Alcoholic hepatitis,"",""
+alcohol,303399018,Alcoholic liver damage,"",""
+alcohol,886501000006115,Alcoholic liver damage NOS,"",""
+alcohol,294672019,Alcoholic paranoia,"",""
+alcohol,294676016,Alcoholic psychosis NOS,"",""
+alcohol,251195015,Alcoholics anonymous,"",""
+alcohol,12878014,Alcoholism,"",""
+alcohol,461112017,Alcoholism counselling,"",""
+alcohol,283451018,Aversion therapy - alcoholism,"",""
+alcohol,250332015,Beer drinker,"",""
+alcohol,342366014,Binge drinker,"",""
+alcohol,1680121000006110,Brief intervention for excessive alcohol consumption completed,"",""
+alcohol,1704281000006117,Brief intervention for excessive alcohol consumption declined,"",""
+alcohol,478046010,Cerebellar ataxia due to alcoholism,"",""
+alcohol,542611000006114,Cerebral degeneration due to alcoholism,"",""
+alcohol,294668018,Chronic alcoholic brain syndrome,"",""
+alcohol,451124014,Chronic alcoholic hepatitis,"",""
+alcohol,110629012,Chronic alcoholism,"",""
+alcohol,295143013,Chronic alcoholism NOS,"",""
+alcohol,295142015,Chronic alcoholism in remission,"",""
+alcohol,295129015,Continuous acute alcoholic intoxication in alcoholism,"",""
+alcohol,295139014,Continuous chronic alcoholism,"",""
+alcohol,507053019,DTs - delirium tremens,"",""
+alcohol,750531000000113,Declined referral to specialist alcohol treatment service,"",""
+alcohol,15244019,Delirium tremens,"",""
+alcohol,371501000000110,Delivery of rehabilitation for alcohol addiction,"",""
+alcohol,117761000006116,Denies alcohol abuse,"",""
+alcohol,502016018,Dipsomania,"",""
+alcohol,480271000000113,Disqualified from driving due to excess alcohol,"",""
+alcohol,250333013,Drinks beer and spirits,"",""
+alcohol,342361016,Drinks in morning to get rid of hangover,"",""
+alcohol,629821000006117,Drinks rarely,"",""
+alcohol,250334019,Drinks wine,"",""
+alcohol,346931015,Drunkenness,"",""
+alcohol,294670010,Drunkenness - pathological,"",""
+alcohol,240741000006114,Education about alcohol consumption,"",""
+alcohol,295130013,Episodic acute alcoholic intoxication in alcoholism,"",""
+alcohol,295141010,Episodic chronic alcoholism,"",""
+alcohol,940781000006116,Evidence of alcohol withdrawal,"",""
+alcohol,250324011,Ex-heavy drinker - (7-9u/day),"",""
+alcohol,250322010,Ex-light drinker - (1-2u/day),"",""
+alcohol,250323017,Ex-moderate drinker - (3-6u/d),"",""
+alcohol,250321015,Ex-trivial drinker (<1u/day),"",""
+alcohol,250329018,Ex-very heavy drinker-(>9u/d),"",""
+alcohol,961571000006111,Excessive use of alcohol,"",""
+alcohol,1680131000006113,Extended intervention for excessive alcohol consumption completed,"",""
+alcohol,1745961000006111,Extended intervention for excessive alcohol consumption declined,"",""
+alcohol,1754191000006119,Extended intervention for excessive alcohol consumption declined,"",""
+alcohol,342421016,Feels should cut down drinking,"",""
+alcohol,380081000006115,Finding of alcohol in blood,"",""
+alcohol,855071000006115,Grade A none drinker or rare,"",""
+alcohol,251626014,H/O: alcoholism,"",""
+alcohol,223671000000110,Hangover from alcohol,"",""
+alcohol,299081000000114,Harmful alcohol use,"",""
+alcohol,299061000000117,Hazardous alcohol use,"",""
+alcohol,817981000006115,Health education - alcohol,"",""
+alcohol,144179014,Heavy drinker,"",""
+alcohol,250314015,Heavy drinker - 7-9u/day,"",""
+alcohol,317636014,High ethanol level in blood,"",""
+alcohol,1738381000000119,Higher risk drinking,"",""
+alcohol,346501000006111,History of substance abuse,"",""
+alcohol,2364891000000111,Hospital alcohol liaison team report received,"",""
+alcohol,2454281000000112,Hospital attendance related to personal alcohol consumption,"",""
+alcohol,1878791000006112,In-house alcohol detoxification,"",""
+alcohol,2298341000000114,In-house alcohol detoxification,"",""
+alcohol,1738341000000110,Increasing risk drinking,"",""
+alcohol,346930019,Inebriety NOS,"",""
+alcohol,8364771000006117,Injury following alcohol use,"",""
+alcohol,769451000006111,Intoxication - alcohol,"",""
+alcohol,394681000006119,Korsakoff's psychosis,"",""
+alcohol,753331000006118,Korsakov alcoholic psychosis,"",""
+alcohol,294662017,Korsakov's alcoholic psychosis with peripheral neuritis,"",""
+alcohol,342320016,Light drinker,"",""
+alcohol,250312016,Light drinker - 1-2u/day,"",""
+alcohol,1738421000000111,Lower risk drinking,"",""
+alcohol,263572010,Maternal alcohol abuse,"",""
+alcohol,306615012,Maternal care for (suspected) damage to fetus from alcohol,"",""
+alcohol,1973481000006115,"Mental & behav dis due to use alcohol: acute intoxication, pathological intoxication","",""
+alcohol,1972151000006110,"Mental & behav dis due to use alcohol: acute intoxication, uncomplicated","",""
+alcohol,1973411000006110,"Mental & behav dis due to use alcohol: acute intoxication, with coma","",""
+alcohol,1973441000006114,"Mental & behav dis due to use alcohol: acute intoxication, with convulsions","",""
+alcohol,1973241000006113,"Mental & behav dis due to use alcohol: acute intoxication, with delirium","",""
+alcohol,1972271000006112,"Mental & behav dis due to use alcohol: acute intoxication, with other medical complications","",""
+alcohol,1973321000006113,"Mental & behav dis due to use alcohol: acute intoxication, with perceptual distortions","",""
+alcohol,1972161000006112,"Mental & behav dis due to use alcohol: acute intoxication, with trauma or other bodily injury","",""
+alcohol,1975461000006114,"Mental & behav dis due to use alcohol: psychotic disorder, mixed","",""
+alcohol,1975181000006111,"Mental & behav dis due to use alcohol: psychotic disorder, predominantly delusional","",""
+alcohol,1975371000006110,"Mental & behav dis due to use alcohol: psychotic disorder, predominantly depressive symptoms","",""
+alcohol,1975291000006117,"Mental & behav dis due to use alcohol: psychotic disorder, predominantly hallucinatory","",""
+alcohol,1975411000006111,"Mental & behav dis due to use alcohol: psychotic disorder, predominantly manic symptoms","",""
+alcohol,1975341000006119,"Mental & behav dis due to use alcohol: psychotic disorder, predominantly polymorphic","",""
+alcohol,1975141000006117,"Mental & behav dis due to use alcohol: psychotic disorder, schizophrenia-like","",""
+alcohol,1975591000006119,"Mental & behav dis due to use alcohol: resid & late-onset psychot dis, dementia","",""
+alcohol,1975511000006112,"Mental & behav dis due to use alcohol: resid & late-onset psychot dis, flashbacks","",""
+alcohol,1976111000006110,"Mental & behav dis due to use alcohol: resid & late-onset psychot dis, late-onset psychotic disorder","",""
+alcohol,1976071000006119,"Mental & behav dis due to use alcohol: resid & late-onset psychot dis, other persisting cognitive impairment","",""
+alcohol,1975541000006111,"Mental & behav dis due to use alcohol: resid & late-onset psychot dis, personality or behaviour disorder","",""
+alcohol,1975661000006111,"Mental & behav dis due to use alcohol: resid & late-onset psychot dis, residual affective disorder","",""
+alcohol,1974521000006117,"Mental & behav dis due to use alcohol: withdrawl state with delirium, with convulsions","",""
+alcohol,1974301000006117,"Mental & behav dis due to use alcohol: withdrawl state with delirium, without convulsions","",""
+alcohol,1974111000006117,"Mental and behav dis due to use alcohol: dependence syndr, continuous use","",""
+alcohol,1973701000006119,"Mental and behav dis due to use alcohol: dependence syndr, currently abstinent","",""
+alcohol,1973811000006113,"Mental and behav dis due to use alcohol: dependence syndr, currently abstinent, but in a protected environment","",""
+alcohol,1974021000006112,"Mental and behav dis due to use alcohol: dependence syndr, currently abstinent, but receiving treatment with aversive or blocking drugs","",""
+alcohol,1973871000006116,"Mental and behav dis due to use alcohol: dependence syndr, currently on a clinically supervised maintenance or replacement regime [controlled dependence]","",""
+alcohol,1974071000006113,"Mental and behav dis due to use alcohol: dependence syndr, currently using the substance [active dependence]","",""
+alcohol,1974141000006118,"Mental and behav dis due to use alcohol: dependence syndr, episodic use [dipsomania]","",""
+alcohol,1974191000006110,"Mental and behav dis due to use alcohol: withdrawal state, uncomplicated","",""
+alcohol,1974231000006117,"Mental and behav dis due to use alcohol: withdrawal state, with convulsions","",""
+alcohol,970411000006118,Misuse of Alcohol unspecified,"",""
+alcohol,970401000006116,Misuse of mixture of Alcohol,"",""
+alcohol,73012011,Moderate drinker,"",""
+alcohol,250313014,Moderate drinker - 3-6u/day,"",""
+alcohol,217461000000118,Non - drinker,"",""
+alcohol,587231000006111,Non drinker alcohol,"",""
+alcohol,882531000006110,Non-dependent abuse of alcohol,"",""
+alcohol,291352018,Non-drinker alcohol,"",""
+alcohol,401797010,Nondependent alcohol abuse,"",""
+alcohol,295255012,Nondependent alcohol abuse NOS,"",""
+alcohol,295254011,Nondependent alcohol abuse in remission,"",""
+alcohol,295252010,"Nondependent alcohol abuse, continuous","",""
+alcohol,295253017,"Nondependent alcohol abuse, episodic","",""
+alcohol,295251015,"Nondependent alcohol abuse, unspecified","",""
+alcohol,852391000006113,Not interested in reducing alcohol,"",""
+alcohol,254306016,O/E - alcoholic breath,"",""
+alcohol,254305017,O/E - breath - alcohol smell,"",""
+alcohol,629811000006113,Occasional drinker,"",""
+alcohol,453265010,Oesophageal varices in alcoholic cirrhosis of the liver,"",""
+alcohol,401760017,Other alcoholic dementia,"",""
+alcohol,882221000006114,Other alcoholic psychoses,"",""
+alcohol,294673012,Other alcoholic psychosis,"",""
+alcohol,294675017,Other alcoholic psychosis NOS,"",""
+alcohol,459715013,Pain in lymph nodes after alcohol consumption,"",""
+alcohol,294671014,Pathological alcohol intoxication,"",""
+alcohol,3122331000006110,Patient referral for alcoholism rehabilitation,"",""
+alcohol,852401000006110,Ready to start reducing alcohol,"",""
+alcohol,1957791000006115,Reduced alcohol intake,"",""
+alcohol,1675391000006112,Referral by community alcohol team,"",""
+alcohol,831091000006115,Referral to alcohol abuse team,"",""
+alcohol,740641000000115,Referral to alcohol brief intervention service,"",""
+alcohol,831101000006114,Referral to alcohol counsellor,"",""
+alcohol,851931000006116,Referral to alcohol recovery project,"",""
+alcohol,1484890014,Referral to community alcohol team,"",""
+alcohol,1746481000000112,Referral to community alcohol team declined,"",""
+alcohol,2549646014,Referral to community drug and alcohol team,"",""
+alcohol,1926131000006117,Referral to mental health services deferred until alcohol misuse resolved,"",""
+alcohol,622961000000116,Referral to specialist alcohol treatment service,"",""
+alcohol,7264381000006117,Referral to specialist alcohol treatment service declined by patient,"",""
+alcohol,2007461000006118,SRH care activity - alcohol brief intervention,"",""
+alcohol,2716771000000111,Signposting to alcohol misuse service,"",""
+alcohol,295421012,Sleep drunkenness,"",""
+alcohol,47085011,Social drinker,"",""
+alcohol,2419601000000110,Specialist alcohol treatment service signposted,"",""
+alcohol,250331010,Spirit drinker,"",""
+alcohol,250317010,Stopped drinking alcohol,"",""
+alcohol,1538911000006119,Structured alcohol intervention,"",""
+alcohol,970391000006118,Substance misuse of Alcohol,"",""
+alcohol,291355016,Teetotaller,"",""
+alcohol,852411000006113,Thinking about reducing alcohol,"",""
+alcohol,899411000006110,Toxic effects of alcohol,"",""
+alcohol,397729013,Trivial drinker - <1u/day,"",""
+alcohol,3890681000006118,Uncomplicated alcohol withdrawal,"",""
+alcohol,216585018,Under care of community alcohol team,"",""
+alcohol,1806211000006115,Unsuccessful attempts to reduce alcohol consumption,"",""
+alcohol,342322012,Very heavy drinker,"",""
+alcohol,250316018,Very heavy drinker - >9u/day,"",""
+alcohol,501294012,Wernicke-Korsakov syndrome,"",""
+alcohol,2462911000000112,Withdrawn from alcohol detoxification programme,"",""
+alcohol,451082013,[V] Alcohol use,"",""
+alcohol,460926018,[V]Alcohol rehabilitation,"",""
+alcohol,460276013,[V]Personal history of alcoholism,"",""
+alcohol,350971000006112,[X] Adverse reaction to alcohol deterrents,"",""
+alcohol,362921000006118,[X]Alcohol addiction,"",""
+alcohol,362931000006115,[X]Alcohol deterrents caus adverse effects in therapeut use,"",""
+alcohol,362941000006113,[X]Alcoholic dementia NOS,"",""
+alcohol,362961000006112,[X]Alcoholic jealousy,"",""
+alcohol,362971000006117,[X]Alcoholic paranoia,"",""
+alcohol,362981000006119,[X]Alcoholic psychosis NOS,"",""
+alcohol,370961000006119,[X]Chronic alcoholic brain syndrome,"",""
+alcohol,370971000006114,[X]Chronic alcoholism,"",""
+alcohol,376451000006113,"[X]Delirium tremens, alcohol induced","",""
+alcohol,377081000006114,[X]Dipsomania,"",""
+alcohol,379971000006119,[X]Evid alch invl detrm by levl intox alch invl not oth spec,"",""
+alcohol,379981000006116,[X]Evid alcoh invl determ by levl intox very sev alcoh intox,"",""
+alcohol,379991000006118,[X]Evid alcoh invol determ by level of intox mod alcoh intox,"",""
+alcohol,380001000006112,[X]Evid alcoh invol determ by level of intox sev alcoh intox,"",""
+alcohol,380011000006110,[X]Evid alcoh invol determ by levl of intox mild alcoh intox,"",""
+alcohol,380031000006116,[X]Evid of alcohol involv determind by level of intoxication,"",""
+alcohol,380041000006114,[X]Eviden alcoh involv blood alcoh level 240mg/100ml or more,"",""
+alcohol,380051000006111,[X]Eviden of alcoh involv blood alcoh level 100-119mg/100ml,"",""
+alcohol,380061000006113,[X]Eviden of alcoh involv blood alcoh level 120-199mg/100ml,"",""
+alcohol,380071000006118,[X]Eviden of alcoh involv blood alcoh level 200-239mg/100ml,"",""
+alcohol,380091000006117,[X]Eviden of alcohl involv blood alcohl level 20-39mg/100ml,"",""
+alcohol,380101000006111,[X]Eviden of alcohl involv blood alcohl level 40-59mg/100ml,"",""
+alcohol,380111000006114,[X]Eviden of alcohl involv blood alcohl level 60-79mg/100ml,"",""
+alcohol,380121000006118,[X]Eviden of alcohl involv blood alcohl level 80-99mg/100ml,"",""
+alcohol,380131000006115,[X]Evidence of alcohl involv determin by blood alcohl level,"",""
+alcohol,397201000006116,[X]Men & behav dis due alcoh: resid & late-onset psychot dis,"",""
+alcohol,397211000006118,[X]Men & behav dis due alcohl: withdrawl state with delirium,"",""
+alcohol,397241000006119,[X]Men & behav dis due to use alcohol: oth men & behav dis,"",""
+alcohol,397431000006111,[X]Ment & behav dis due use alcohol: unsp ment & behav dis,"",""
+alcohol,397611000006115,[X]Mental & behav dis due to use alcohol: acute intoxication,"",""
+alcohol,397801000006117,[X]Mental and behav dis due to use alcohol: dependence syndr,"",""
+alcohol,397811000006119,[X]Mental and behav dis due to use alcohol: withdrawal state,"",""
+alcohol,4533151000006116,AI - Alcohol intake,"",160573003
+alcohol,4120321000006111,Abstinent,"",105542008
+alcohol,4978581000006119,Alcohol binge,"",228326007
+alcohol,1221271018,Alcohol consumption,136..00,160573003
+alcohol,476411000006118,Alcohol consumption NOS,136Z.00,160573003
+alcohol,4533141000006118,Alcohol intake,"",160573003
+alcohol,476501000006115,Alcohol intake,"",476501000006104
+alcohol,250335018,Alcohol intake above recommended sensible limits,136K.00,160592001
+alcohol,250340014,Alcohol intake within recommended sensible limits,136L.00,160593006
+alcohol,502017010,Alcohol problem drinking,E23..12,7200002
+alcohol,4987141000006114,Alcohol units,"",228956008
+alcohol,8458781000006110,Alcohol units consumed per day,"",1082631000000102
+alcohol,556651000000116,Alcohol units consumed per week,136V.00,1082641000000106
+alcohol,14147511000006111,Alcoholic beverage intake,"",897148007
+alcohol,4978481000006118,Alcoholic binges exceeding safe amounts,"",228317009
+alcohol,4978471000006116,Alcoholic binges exceeding sensible amounts,"",228316000
+alcohol,14147521000006115,Alcoholic drink intake,"",897148007
+alcohol,4533191000006110,Alcoholic drink intake,"",160573003
+alcohol,250332015,Beer drinker,136G.00,160589000
+alcohol,342366014,Binge drinker,136R.00,228315001
+alcohol,2502061000006114,Current drinker,"",219006
+alcohol,4978491000006115,Daily drinker,"",228319007
+alcohol,4978571000006117,Drinking binge,"",228326007
+alcohol,2502081000006116,Drinks alcohol,"",219006
+alcohol,4978501000006111,Drinks alcohol daily,"",228319007
+alcohol,4978421000006117,Drinks alcohol unevenly through week,"",228313008
+alcohol,7334601000006116,Drinks alcoholic cider,"",447087000
+alcohol,250333013,Drinks beer and spirits,136H.00,160590009
+alcohol,3913321000006111,Drinks heavily,"",86933000
+alcohol,4977971000006112,Drinks on special occasions,"",228276006
+alcohol,629821000006117,Drinks rarely,1362.11,266917007
+alcohol,250334019,Drinks wine,136I.00,160591008
+alcohol,4978321000006111,Drinks with friends,"",228302005
+alcohol,2911301000006110,Drunk,"",25702006
+alcohol,346931015,Drunkenness,E250.11,25702006
+alcohol,4533171000006114,ETOH - Alcohol intake,"",160573003
+alcohol,4533451000006113,Excessive alcohol consumption,"",160592001
+alcohol,4533461000006110,Excessive alcohol use,"",160592001
+alcohol,4533431000006118,Excessive ethanol consumption,"",160592001
+alcohol,961571000006111,Excessive use of alcohol,"",961571000006107
+alcohol,4977991000006113,Fairly heavy drinker,"",228278007
+alcohol,4978511000006114,Habitual drinker,"",228320001
+alcohol,223671000000110,Hangover from alcohol,E250.12,32553006
+alcohol,299061000000117,Hazardous alcohol use,136S.00,198421000000108
+alcohol,144179014,Heavy drinker,136P.00,86933000
+alcohol,250314015,Heavy drinker - 7-9u/day,1365.00,160577002
+alcohol,1738341000000110,Increasing risk drinking,136a.00,777631000000108
+alcohol,342320016,Light drinker,136N.00,228277002
+alcohol,250312016,Light drinker - 1-2u/day,1363.00,160575005
+alcohol,1738421000000111,Lower risk drinking,136d.00,777671000000105
+alcohol,73012011,Moderate drinker,136O.00,43783005
+alcohol,250313014,Moderate drinker - 3-6u/day,1364.00,160576006
+alcohol,852391000006113,Not interested in reducing alcohol,"",852391000006109
+alcohol,750721000000118,Number of alcohol units consumed on heaviest drinking day,136X.00,442547005
+alcohol,629811000006113,Occasional drinker,1362.12,228276006
+alcohol,4978031000006111,Problem drinker,"",228281002
+alcohol,47085011,Social drinker,136J.00,28127009
+alcohol,250331010,Spirit drinker,136F.00,160588008
+alcohol,852411000006113,Thinking about reducing alcohol,"",852411000006109
+alcohol,397729013,Trivial drinker - <1u/day,1362.00,266917007
+alcohol,9344021000006112,Unhealthy alcohol drinking behaviour,"",10939881000119105
+alcohol,342322012,Very heavy drinker,136Q.00,228279004
+alcohol,250316018,Very heavy drinker - >9u/day,1366.00,160578007
+alcohol,4533231000006117,Very heavy drinker - greater than 9 units/day,"",160578007
+alcohol,4978431000006119,Weekend drinker,"",228314002
+alcohol,4533441000006111,XS - Excessive alcohol consumption,"",160592001
+alcohol,451082013,[V] Alcohol use,ZV4KC00,219006
+alcohol,380031000006116,[X]Evid of alcohol involv determind by level of intoxication,U81..00,25702006
+alcohol,4987151000006111,alcohol units/day,"",228957004
+alcohol,4987161000006113,alcohol units/week,"",228958009
+alcohol,1662551000006113,dental recall - excessive alcohol use,"",""
+alcohol,3843491000006118,Ex-drinker,"",82581004
+alcohol,250324011,Ex-heavy drinker - (7-9u/day),136D.00,160585006
+alcohol,250322010,Ex-light drinker - (1-2u/day),136B.00,160583004
+alcohol,250323017,Ex-moderate drinker - (3-6u/d),136C.00,160584005
+alcohol,5720641000006112,Ex-problem drinker,"",286857004
+alcohol,250321015,Ex-trivial drinker (<1u/day),136A.00,160582009
+alcohol,4533271000006119,Ex-trivial drinker - less than 1 unit/day,"",160582009
+alcohol,4533331000006113,Ex-very heavy drinker - greater than 9 units/day,"",160587003
+alcohol,250329018,Ex-very heavy drinker-(>9u/d),136E.00,160587003
+alcohol,250317010,Stopped drinking alcohol,1367.00,160579004
+alcohol,4978631000006116,Time since stopped drinking,"",228329000
+alcohol,4978581000006119,Alcohol binge,"",228326007
+alcohol,250335018,Alcohol intake above recommended sensible limits,"",160592001
+alcohol,4978041000006118,Alcoholic,"",228281002
+alcohol,4978481000006118,Alcoholic binges exceeding safe amounts,"",228317009
+alcohol,4978471000006116,Alcoholic binges exceeding sensible amounts,"",228316000
+alcohol,342366014,Binge drinker,"",228315001
+alcohol,4978591000006116,Binge drinking,"",228326007
+alcohol,4978061000006119,Dependent drinker,"",228281002
+alcohol,4978571000006117,Drinking binge,"",228326007
+alcohol,3913321000006111,Drinks heavily,"",86933000
+alcohol,4978461000006111,Episodic drinker,"",228315001
+alcohol,4533451000006113,Excessive alcohol consumption,"",160592001
+alcohol,4533461000006110,Excessive alcohol use,"",160592001
+alcohol,4533431000006118,Excessive ethanol consumption,"",160592001
+alcohol,4977991000006113,Fairly heavy drinker,"",228278007
+alcohol,299081000000114,Harmful alcohol use,"",198431000000105
+alcohol,299061000000117,Hazardous alcohol use,"",198421000000108
+alcohol,144179014,Heavy drinker,"",86933000
+alcohol,250314015,Heavy drinker - 7-9u/day,"",160577002
+alcohol,1738381000000119,Higher risk drinking,"",777651000000101
+alcohol,1738341000000110,Increasing risk drinking,"",777631000000108
+alcohol,4978031000006111,Problem drinker,"",228281002
+alcohol,9344031000006110,Unhealthy alcohol drinking behavior,"",10939881000119105
+alcohol,9344021000006112,Unhealthy alcohol drinking behaviour,"",10939881000119105
+alcohol,342322012,Very heavy drinker,"",228279004
+alcohol,250316018,Very heavy drinker - >9u/day,"",160578007
+alcohol,4533231000006117,Very heavy drinker - greater than 9 units/day,"",160578007
+alcohol,4533441000006111,XS - Excessive alcohol consumption,"",160592001
+alcohol,5738341000006119,Does not drink,"",288856003
+alcohol,4120351000006119,Does not drink alcohol,"",105542008
+alcohol,4977911000006115,Lifetime non-drinker,"",228274009
+alcohol,13628811000006110,Lifetime non-drinker of alcohol,"",783261004
+alcohol,4977931000006114,Lifetime teetotaller,"",228274009
+alcohol,4120341000006116,Never drinks,"",105542008
+alcohol,217461000000118,Non - drinker,136M.00,105542008
+alcohol,4120371000006112,Non - drinker alcohol,"",105542008
+alcohol,587231000006111,Non drinker alcohol,1361.11,105542008
+alcohol,291352018,Non-drinker alcohol,1361.12,105542008
+alcohol,291355016,Teetotaller,1361.00,105542008
+bmi,2196071000000116,Baseline body mass index,"",""
+bmi,1780175010,Baseline weight,"",""
+bmi,100716012,Body mass index,"",""
+bmi,923861000006112,Body mass index,"",""
+bmi,1808071000006119,Body mass index 18.5-24.9,"",""
+bmi,2474325012,Body mass index 20-24 - normal,"",""
+bmi,253848011,Body mass index 30+ - obesity,"",""
+bmi,2160062010,Body mass index 40+ - severely obese,"",""
+bmi,253847018,Body mass index index 25-29 - overweight,"",""
+bmi,1808061000006114,Body mass index less than 18.5,"",""
+bmi,453856012,Body mass index less than 20,"",""
+bmi,253677014,Body weight,"",""
+bmi,1750501000006114,Checking weight monitoring,"",""
+bmi,567001000000116,Counterweight programme,"",""
+bmi,253846010,Decreased body mass index,"",""
+bmi,317244017,Failure to gain weight,"",""
+bmi,982601000006111,Height (Over),"",""
+bmi,982611000006114,Height (Under),"",""
+bmi,253845014,Increased body mass index,"",""
+bmi,253844013,Normal body mass index,"",""
+bmi,253687013,O/E - Underweight,"",""
+bmi,923831000006115,O/E - height,"",""
+bmi,284561000006119,O/E - height 10-20% < average,"",""
+bmi,253676017,O/E - height NOS,"",""
+bmi,411922013,O/E - overweight,"",""
+bmi,923851000006110,O/E - weight,"",""
+bmi,402435016,O/E - weight 10-20% over ideal,"",""
+bmi,272551000006116,O/E - weight > 20% below ideal,"",""
+bmi,253688015,O/E - weight NOS,"",""
+bmi,217781000000116,O/E - weight greater than 20% over ideal,"",""
+bmi,253680010,O/E - weight within 10% ideal,"",""
+bmi,272151000006114,O/E -height > 20% over average,"",""
+bmi,253672015,O/E -height within 10% average,"",""
+bmi,253679012,O/E -weight 10-20% below ideal,"",""
+bmi,253673013,O/E-height 10-20% over average,"",""
+bmi,271181000006113,O/E-height > 20% below average,"",""
+bmi,2350241000000116,Obese class I (body mass index 30.0 - 34.9),"",""
+bmi,2350261000000115,Obese class II (body mass index 35.0 - 39.9),"",""
+bmi,356960015,Overweight,"",""
+bmi,1910931000006112,Reported height,"",""
+bmi,1910911000006118,Reported weight,"",""
+bmi,253669010,Standing height,"",""
+bmi,2159952010,Underweight,"",""
+bmi,2316211000000111,Unintentional weight gain,"",""
+bmi,982581000006118,Weight (Over),"",""
+bmi,982591000006115,Weight (Under),"",""
+bmi,1809441000006111,Weight change,"",""
+bmi,252192019,Weight decreasing,"",""
+bmi,252191014,Weight increasing,"",""
+bmi,451201014,Weight monitoring,"",""
+bmi,857681000006117,Weight reduction clinic,"",""
+bmi,59281000006111,Weight screening,"",""
+bmi,2536041016,Weight static,"",""
+bmi,406169014,Weight steady,"",""
+bmi,910251000006110,[RFC] Overweight,"",""
+bmi,908721000006111,[RFC] Overweight/ underweight,"",""
+bmi,910261000006112,[RFC] Underweight,"",""
+bmi,909921000006118,[RFC] Weight problem,"",""
+bmi,3484801000006114,BMI - Body mass index,"",60621009
+bmi,8286991000006119,Baseline BMI (body mass index),"",846931000000101
+bmi,2196071000000116,Baseline body mass index,"",846931000000101
+bmi,100716012,Body mass index,"",60621009
+bmi,11923361000006119,Finding of body mass index,"",301331008
+bmi,5892201000006119,Observation of body mass index,"",301331008
+bmi,3484811000006112,Quetelet index,"",60621009
+bmi,3484791000006113,Weight: body mass,"",60621009
+bmi,2474325012,Body mass index 20-24 - normal,"",412768003
+bmi,8330691000006110,Child BMI (body mass index) on 91st centile,"",920971000000105
+bmi,2362261000000111,Child body mass index 10th-24th centile,"",920251000000105
+bmi,2362381000000111,Child body mass index 26th-49th centile,"",920291000000102
+bmi,2362121000000112,Child body mass index 3rd-8th centile,"",920201000000109
+bmi,2363511000000115,Child body mass index 51st-74th centile,"",920841000000108
+bmi,2363771000000117,Child body mass index 76th-90th centile,"",920951000000101
+bmi,2362321000000110,Child body mass index on 25th centile,"",920271000000101
+bmi,2362061000000117,Child body mass index on 2nd centile,"",920181000000105
+bmi,2362441000000114,Child body mass index on 50th centile,"",920311000000101
+bmi,2363711000000110,Child body mass index on 75th centile,"",920931000000108
+bmi,2363831000000113,Child body mass index on 91st centile,"",920971000000105
+bmi,2362201000000112,Child body mass index on 9th centile,"",920231000000103
+bmi,3070611000006119,Normal BMI (body mass index),"",35425004
+bmi,253844013,Normal body mass index,"",35425004
+bmi,6763401000006111,BMI (body mass index) 40+ - severely obese,"",408512008
+bmi,4553741000006118,BMI 30+ - obesity,"",162864005
+bmi,253848011,Body mass index 30+ - obesity,"",162864005
+bmi,6763391000006114,Body mass index 40+ - morbidly obese,"",408512008
+bmi,2160062010,Body mass index 40+ - severely obese,"",408512008
+bmi,2364011000000110,Child body mass index 98.1st-99.6th centile,"",921031000000102
+bmi,2364071000000117,Child body mass index greater than 99.6th centile,"",921051000000109
+bmi,253576010,O/E - obese,"",162690006
+bmi,280881000006115,O/E - obese,"",162690006
+bmi,6866991000006116,Obese,"",414915002
+bmi,12113161000006113,Obese class I,"",443371000124107
+bmi,2350241000000116,Obese class I (body mass index 30.0 - 34.9),"",914721000000105
+bmi,12113181000006115,Obese class II,"",443381000124105
+bmi,2350261000000115,Obese class II (body mass index 35.0 - 39.9),"",914731000000107
+bmi,13926671000006119,Obese class III,"",819948005
+bmi,13926691000006118,Obese class III (body mass index equal to or greater than 40.0),"",819948005
+bmi,1900331000006113,Obese class III (body mass index equal to or greater than 40.0),"",914741000000103
+bmi,4550451000006118,On examination - obese,"",162690006
+bmi,4553721000006113,BMI 25-29 - overweight,"",162863004
+bmi,4553701000006115,Body mass index 25-29 - overweight,"",162863004
+bmi,253847018,Body mass index index 25-29 - overweight,"",162863004
+bmi,2363891000000114,Child body mass index 92nd-97th centile,"",920991000000109
+bmi,2363951000000111,Child body mass index on 98th centile,"",921011000000105
+bmi,7833991000006118,Overweight in adulthood with body mass index of 25 or more but less than 30,"",722595002
+bmi,5998281000006119,BMI less than 20,"",310252000
+bmi,7068841000006116,Body mass index less than 16.5,"",427090001
+bmi,453856012,Body mass index less than 20,"",310252000
+bmi,2362001000000116,Child body mass index 0.4th-1.9th centile,"",920161000000101
+bmi,2361941000000112,Child body mass index less than 0.4th centile,"",920141000000102
+height,3315721000006119,Body height,"",50373000
+height,3315711000006110,Body height measure,"",50373000
+height,5256071000006119,General finding of height,"",248327008
+height,2729021000006118,Measuring height of patient,"",14456009
+height,11905141000006112,O/E - height,"",162755006
+height,253676017,O/E - height NOS,"",248333004
+height,4551671000006115,On examination - height,"",162755006
+height,253669010,Standing height,"",248333004
+smoking,1488922018,Adverse reaction to bupropion,"",""
+smoking,936011000006114,Advice on effects of smoking on health,"",""
+smoking,21681000000118,Anti-smoking monitoring admin.,"",""
+smoking,21691000000116,Anti-smoking monitoring administration,"",""
+smoking,1739161000000118,Asthma trigger - tobacco smoke,"",""
+smoking,1771191000006119,Attends smoking cessation clinic not at practice,"",""
+smoking,498831000006118,Attends stop smoking monitoring,"",""
+smoking,1125741000000111,Brief intervention for smoking cessation,"",""
+smoking,1488871012,Bupropion contraindicated,"",""
+smoking,1488872017,Bupropion refused,"",""
+smoking,1704581000006119,COPD structured smoking assessment declined,"",""
+smoking,904111000006113,Carbon monoxide validation confirms non-smoker,"",""
+smoking,904121000006117,Carbon monoxide validation confirms smoker,"",""
+smoking,1873511000006118,Care contact service: Smoking/substance cessation/interven prog.,"",""
+smoking,1889691000006115,Child 27-30 mth exam. - discuss with smoking cessation service,"",""
+smoking,1889711000006117,Child 27-30 mth exam. - refused smoking cessation service,"",""
+smoking,1889701000006115,Child 27-30 mth exam. - requ. assist. from smoking cessation,"",""
+smoking,1889681000006118,Child 27-30 mth exam.- signpost to smoking cessation,"",""
+smoking,1889671000006116,Child 27-30 mth exam.- smoking cessation support provided,"",""
+smoking,1704571000006117,Chronic obstructive pulmonary disease structured smoking assessment declined,"",""
+smoking,344794017,Cigar consumption,"",""
+smoking,99639019,Cigar smoker,"",""
+smoking,344793011,Cigarette consumption,"",""
+smoking,1780396011,Cigarette pack-years,"",""
+smoking,108938018,Cigarette smoker,"",""
+smoking,854021000006115,Cigarette smoker,"",""
+smoking,1662911000000114,Consent given for follow-up by smoking cessation team,"",""
+smoking,1755201000006117,Consent given for follow-up evaluation after smoking cessation intervention,"",""
+smoking,1651711000000113,Consent given for smoking cessation data sharing,"",""
+smoking,461114016,Counselling about tobacco use,"",""
+smoking,604961000006114,Current Smoker NOS,"",""
+smoking,250374013,Current non-smoker,"",""
+smoking,503483019,Current smoker,"",""
+smoking,854071000006119,Current smoker,"",""
+smoking,1152111000000118,Current smoker annual review,"",""
+smoking,1714541000006110,Current smoker annual review - enhanced services admin,"",""
+smoking,62881000000117,DNA - Did not attend smoking cessation clinic,"",""
+smoking,250385010,Date ceased smoking,"",""
+smoking,904091000006116,Date of last cigarette,"",""
+smoking,854151000006111,Date stopped smoking,"",""
+smoking,1662951000000113,Declined consent for follow-up by smoking cessation team,"",""
+smoking,1755231000006113,Declined consent for follow-up evaluation after smoking cessation intervention,"",""
+smoking,1653781000000119,Declined consent for smoking cessation data sharing,"",""
+smoking,903041000006110,EX-Smoker NOS,"",""
+smoking,2265711000000117,Electronic cigarette user,"",""
+smoking,1059701000000119,Ex roll-up cigarette smoker,"",""
+smoking,2336091000000117,Ex user of electronic cigarette,"",""
+smoking,649851000006112,Ex- Rolled Tobacco Smoker,"",""
+smoking,649861000006114,Ex-Cigarette Smoker,"",""
+smoking,649821000006115,Ex-cigar smoker,"",""
+smoking,418914010,Ex-cigarette smoker,"",""
+smoking,250366012,Ex-heavy cigarette smoker (20-39/day),"",""
+smoking,250364010,Ex-light cigarette smoker (1-9/day),"",""
+smoking,250365011,Ex-moderate cigarette smoker (10-19/day),"",""
+smoking,649831000006117,Ex-pipe smoker,"",""
+smoking,854051000006112,Ex-pipe smoker,"",""
+smoking,649841000006110,Ex-smoker,"",""
+smoking,250371017,Ex-smoker - amount unknown,"",""
+smoking,853001000006110,Ex-smoker NOS,"",""
+smoking,1154471000000114,Ex-smoker annual review,"",""
+smoking,1123951000000110,Ex-smoker annual review - enhanced services administration,"",""
+smoking,250363016,Ex-trivial cigarette smoker (<1/day),"",""
+smoking,250367015,Ex-very heavy cigarette smoker (40+/day),"",""
+smoking,408878014,Fagerstrom Test for Nicotine Dependence total score,"",""
+smoking,1592611000000110,Failed attempt to stop smoking,"",""
+smoking,854951000006113,Grade A non-smoker,"",""
+smoking,854961000006110,Grade B light smoker (1-10/day),"",""
+smoking,854981000006117,Grade C moderate smoker (11-20/day),"",""
+smoking,855001000006114,Grade D heavy smoker (>20 Day),"",""
+smoking,852111000006118,Gradual smoking reduction,"",""
+smoking,1778181000006110,Group session: Stop smoking education programme,"",""
+smoking,923611000006113,Health ed. - smoking,"",""
+smoking,819331000006110,Heavy cigarette smoker (20-39 cigs/day),"",""
+smoking,298701000000114,History of tobacco use,"",""
+smoking,1925121000006113,Issue of nicotine replacement therapy voucher,"",""
+smoking,250368013,Keeps trying to stop smoking,"",""
+smoking,743331000006116,Light cigarette smoker (1-9 cigs/day),"",""
+smoking,1716141000000117,Lost to smoking cessation follow-up,"",""
+smoking,263570019,Maternal tobacco abuse,"",""
+smoking,1974931000006114,"Mental & behav dis due to tobacco: resid & late-onset psychot dis, dementia","",""
+smoking,1974841000006114,"Mental & behav dis due to tobacco: resid & late-onset psychot dis, flashbacks","",""
+smoking,1974981000006110,"Mental & behav dis due to tobacco: resid & late-onset psychot dis, late-onset psychotic disorder","",""
+smoking,1974961000006117,"Mental & behav dis due to tobacco: resid & late-onset psychot dis, other persisting cognitive impairment","",""
+smoking,1974871000006118,"Mental & behav dis due to tobacco: resid & late-onset psychot dis, personality or behaviour disorder","",""
+smoking,1974911000006115,"Mental & behav dis due to tobacco: resid & late-onset psychot dis, residual affective disorder","",""
+smoking,1974581000006118,"Mental & behav dis due to tobacco: withdrawl state wth delirium, with convulsions","",""
+smoking,1974571000006116,"Mental & behav dis due to tobacco: withdrawl state wth delirium, without convulsions","",""
+smoking,1973821000006117,"Mental & behav dis due to use tobacco: acute intoxication, uncomplicated","",""
+smoking,1973981000006113,"Mental & behav dis due to use tobacco: acute intoxication, with coma","",""
+smoking,1974031000006110,"Mental & behav dis due to use tobacco: acute intoxication, with convulsions","",""
+smoking,1973921000006114,"Mental & behav dis due to use tobacco: acute intoxication, with delirium","",""
+smoking,1973851000006114,"Mental & behav dis due to use tobacco: acute intoxication, with other medical complications","",""
+smoking,1973951000006117,"Mental & behav dis due to use tobacco: acute intoxication, with perceptual distortions","",""
+smoking,1973841000006112,"Mental & behav dis due to use tobacco: acute intoxication, with trauma or other bodily injury","",""
+smoking,1974811000006110,"Mental & behav dis due to use tobacco: psychotic disorder, mixed","",""
+smoking,1974681000006119,"Mental & behav dis due to use tobacco: psychotic disorder, predominantly delusional","",""
+smoking,1974761000006115,"Mental & behav dis due to use tobacco: psychotic disorder, predominantly depressive symptoms","",""
+smoking,1974711000006118,"Mental & behav dis due to use tobacco: psychotic disorder, predominantly hallucinatory","",""
+smoking,1974791000006111,"Mental & behav dis due to use tobacco: psychotic disorder, predominantly manic symptoms","",""
+smoking,1974741000006119,"Mental & behav dis due to use tobacco: psychotic disorder, predominantly polymorphic","",""
+smoking,1974651000006110,"Mental & behav dis due to use tobacco: psychotic disorder, schizophrenia-like","",""
+smoking,1974421000006116,"Mental and behav dis due to use tobacco: dependence syndr, continuous use","",""
+smoking,1974281000006116,"Mental and behav dis due to use tobacco: dependence syndr, currently abstinent","",""
+smoking,1974311000006119,"Mental and behav dis due to use tobacco: dependence syndr, currently abstinent, but in a protected environment","",""
+smoking,1974371000006111,"Mental and behav dis due to use tobacco: dependence syndr, currently abstinent, but receiving treatment with aversive or blocking drugs","",""
+smoking,1974341000006115,"Mental and behav dis due to use tobacco: dependence syndr, currently on a clinically supervised maintenance or replacement regime [controlled dependence]","",""
+smoking,1974401000006114,"Mental and behav dis due to use tobacco: dependence syndr, currently using the substance [active dependence]","",""
+smoking,1974461000006110,"Mental and behav dis due to use tobacco: dependence syndr, episodic use [dipsomania]","",""
+smoking,1974501000006110,"Mental and behav dis due to use tobacco: withdrawal state, uncomplicated","",""
+smoking,1974531000006119,"Mental and behav dis due to use tobacco: withdrawal state, with convulsions","",""
+smoking,2474719011,Minutes from waking to first tobacco consumption,"",""
+smoking,983101000006113,Misuse of Nicotine,"",""
+smoking,700121000006118,Moderate cigarette smoker (10-19 cigs/day),"",""
+smoking,285792013,Monitoring of smoking cessation therapy refused,"",""
+smoking,1484933010,Negotiated date for cessation of smoking,"",""
+smoking,397732011,Never smoked tobacco,"",""
+smoking,457286014,Nicotine replacement therapy,"",""
+smoking,1488870013,Nicotine replacement therapy contraindicated,"",""
+smoking,1697731000006111,Nicotine replacement therapy not tolerated,"",""
+smoking,998861000006112,Nicotine replacement therapy provided by community pharmacist,"",""
+smoking,1484937011,Nicotine replacement therapy provided free,"",""
+smoking,459484017,Nicotine replacement therapy refused,"",""
+smoking,482811000000118,Nicotine replacement therapy using nicotine gum,"",""
+smoking,482831000000114,Nicotine replacement therapy using nicotine inhalator,"",""
+smoking,482851000000119,Nicotine replacement therapy using nicotine lozenge,"",""
+smoking,1979481000006118,Nicotine replacement therapy using nicotine mouth spray,"",""
+smoking,1979471000006116,Nicotine replacement therapy using nicotine nasal spray,"",""
+smoking,482791000000119,Nicotine replacement therapy using nicotine patch,"",""
+smoking,1676351000006110,Nicotine replacement therapy using nicotine sublingual tablets,"",""
+smoking,150398019,Nicotine withdrawal,"",""
+smoking,295951010,Nicotine-induced organic mental disorder,"",""
+smoking,1488666019,No smokers in the household,"",""
+smoking,14866014,Non-smoker,"",""
+smoking,1154431000000112,Non-smoker annual review,"",""
+smoking,1123751000000113,Non-smoker annual review - enhanced services administration,"",""
+smoking,1488578010,Not interested in stopping smoking,"",""
+smoking,903981000006117,Not interested in stopping smoking,"",""
+smoking,397733018,Occasional smoker,"",""
+smoking,37311000006117,Other anti-smoking drug given,"",""
+smoking,482871000000111,Other specified smoking cessation therapy,"",""
+smoking,459524018,Over the counter nicotine replacement therapy,"",""
+smoking,460127014,Pack years,"",""
+smoking,72373013,Passive smoker,"",""
+smoking,854111000006110,Past smoker,"",""
+smoking,136515019,Pipe smoker,"",""
+smoking,344795016,Pipe tobacco consumption,"",""
+smoking,1563081000000115,Practice based smoking cessation programme start date,"",""
+smoking,265092010,Pregnancy smoking advice,"",""
+smoking,923201000006112,Pregnancy smoking advice,"",""
+smoking,904021000006118,Previous smoking quit attempts,"",""
+smoking,2982426011,Provision of smoking cessation leaflet,"",""
+smoking,1488577017,Ready to stop smoking,"",""
+smoking,904001000006111,Ready to stop smoking,"",""
+smoking,1777011000006118,Reason for referral: Smoking Cessation,"",""
+smoking,1780360012,Reason for restarting smoking,"",""
+smoking,1151791000000117,Recently stopped smoking,"",""
+smoking,1709641000000115,Referral for smoking cessation service offered,"",""
+smoking,1715591000006117,Referral to National Health Service stop smoking service,"",""
+smoking,1489355012,Referral to smoking cessation advisor,"",""
+smoking,2251911000000114,Referral to smoking cessation service,"",""
+smoking,2251871000000112,Referral to smoking cessation service declined,"",""
+smoking,459722017,Referral to stop-smoking clinic,"",""
+smoking,1704551000006110,Referred for COPD structured smoking assessment,"",""
+smoking,1704561000006112,Referred for chronic obstructive pulmonary disease structured smoking assessment,"",""
+smoking,250375014,Rolls own cigarettes,"",""
+smoking,852981000006111,Rolls own cigarettes,"",""
+smoking,1780273014,Seen by smoking cessation advisor,"",""
+smoking,128130017,Smoker,"",""
+smoking,137711000006111,Smoker (Read codes),"",""
+smoking,137721000006115,Smoker - amount smoked,"",""
+smoking,78013015,Smokers' cough,"",""
+smoking,342443012,Smokes drugs,"",""
+smoking,342444018,Smokes drugs in cigarette form,"",""
+smoking,342445017,Smokes drugs through a pipe,"",""
+smoking,961581000006114,Smokes/uses tobacco products,"",""
+smoking,137761000006114,Smoking Age Ceased,"",""
+smoking,137771000006119,Smoking Age Started,"",""
+smoking,1825081000006118,Smoking cessation 12 week F/U completed,"",""
+smoking,1825071000006116,Smoking cessation 12 week F/U not completed,"",""
+smoking,1823811000006115,Smoking cessation 12 week follow up,"",""
+smoking,2203381000000113,Smoking cessation 12 week follow-up,"",""
+smoking,904151000006114,Smoking cessation 4 week F/U completed,"",""
+smoking,904141000006112,Smoking cessation 4 week F/U not completed,"",""
+smoking,904071000006117,Smoking cessation 4 week follow up,"",""
+smoking,904161000006111,Smoking cessation 52 week F/U completed,"",""
+smoking,904171000006116,Smoking cessation 52 week F/U not completed,"",""
+smoking,904081000006119,Smoking cessation 52 week follow up,"",""
+smoking,1741641000006117,Smoking cessation ESA monitoring template completed,"",""
+smoking,338608011,Smoking cessation advice,"",""
+smoking,1176421000000118,Smoking cessation advice declined,"",""
+smoking,303501000000115,Smoking cessation advice provided by community pharmacist,"",""
+smoking,904221000006110,Smoking cessation bupropion therapy,"",""
+smoking,904201000006117,Smoking cessation confidence score,"",""
+smoking,904181000006118,Smoking cessation counselling,"",""
+smoking,904231000006113,Smoking cessation counselling by telephone,"",""
+smoking,904241000006115,Smoking cessation counselling in person,"",""
+smoking,482771000000118,Smoking cessation drug therapy,"",""
+smoking,1626121000006116,Smoking cessation drug therapy - varenicline,"",""
+smoking,2141561000000115,Smoking cessation drug therapy declined,"",""
+smoking,818061000006111,Smoking cessation education,"",""
+smoking,736241000000116,Smoking cessation enhanced services administration,"",""
+smoking,1704491000006115,Smoking cessation enhanced services administration monitoring template completed,"",""
+smoking,1979491000006115,Smoking cessation follow-up,"",""
+smoking,1484932017,Smoking cessation milestones,"",""
+smoking,904191000006115,Smoking cessation motivation score,"",""
+smoking,1175011000000112,Smoking cessation programme declined,"",""
+smoking,1773560017,Smoking cessation programme start date,"",""
+smoking,1591651000006110,Smoking cessation referral declined,"",""
+smoking,904211000006119,Smoking cessation service patient satisfaction score,"",""
+smoking,492511000000117,Smoking cessation therapy,"",""
+smoking,489931000000114,Smoking cessation therapy NOS,"",""
+smoking,852121000006114,Smoking cessation-maintain abstinence,"",""
+smoking,852131000006112,Smoking cessation-practice nurse support,"",""
+smoking,1488873010,Smoking free weeks,"",""
+smoking,1819411000006114,Smoking increased,"",""
+smoking,216212011,Smoking reduced,"",""
+smoking,137791000006118,Smoking restarted,"",""
+smoking,2670126018,Smoking restarted,"",""
+smoking,2669652019,Smoking started,"",""
+smoking,1833971000006116,Stop Smoking satisfaction questionnaire given,"",""
+smoking,25281000000119,Stop smoking clinic administration,"",""
+smoking,1123541000000118,Stop smoking face to face follow-up,"",""
+smoking,1785671000006116,Stop smoking invitation first short message service text message,"",""
+smoking,1785681000006118,Stop smoking invitation second short message service text message,"",""
+smoking,1751721000000113,Stop smoking invitation short message service text message,"",""
+smoking,1785691000006115,Stop smoking invitation third short message service text message,"",""
+smoking,285793015,Stop smoking monitor default,"",""
+smoking,1694421000006112,Stop smoking monitoring admin.,"",""
+smoking,16261000000110,Stop smoking monitoring administration,"",""
+smoking,128381000006117,Stop smoking monitoring check done,"",""
+smoking,285805010,Stop smoking monitoring delete,"",""
+smoking,128311000006112,Stop smoking monitoring first letter,"",""
+smoking,128321000006116,Stop smoking monitoring second letter,"",""
+smoking,128361000006110,Stop smoking monitoring telephone invite,"",""
+smoking,128331000006118,Stop smoking monitoring third letter,"",""
+smoking,128371000006115,Stop smoking monitoring verbal invite,"",""
+smoking,1750931000000118,Stop smoking service opportunity signposted,"",""
+smoking,250373019,Stopped smoking,"",""
+smoking,1488576014,Thinking about stopping smoking,"",""
+smoking,904031000006115,Thinking about stopping smoking,"",""
+smoking,903051000006112,Tobacco Consumption Nil,"",""
+smoking,250387019,Tobacco consumption NOS,"",""
+smoking,250370016,Tobacco consumption unknown,"",""
+smoking,102951000006115,Tobacco dependence,"",""
+smoking,295260011,Tobacco dependence NOS,"",""
+smoking,295259018,Tobacco dependence in remission,"",""
+smoking,295257016,"Tobacco dependence, continuous","",""
+smoking,295258014,"Tobacco dependence, episodic","",""
+smoking,295256013,"Tobacco dependence, unspecified","",""
+smoking,16588018,Tobacco deposit on teeth,"",""
+smoking,102921000006112,Tobacco smoking consumption,"",""
+smoking,103051000006114,Tobacco usage screen,"",""
+smoking,103061000006111,Tobacco usage screening,"",""
+smoking,460828018,Tobacco user,"",""
+smoking,1809131000006111,Total time smoked,"",""
+smoking,342574011,Total time smoked,"",""
+smoking,324597019,Toxic effect of tobacco and nicotine,"",""
+smoking,88471000006112,Trivial cigarette smoker (less than one cigarette/day),"",""
+smoking,250372012,Trying to give up smoking,"",""
+smoking,1879431000006110,User of electronic cigarette,"",""
+smoking,2462391000000119,Varenicline smoking cessation therapy declined,"",""
+smoking,2462431000000110,Varenicline smoking cessation therapy offered,"",""
+smoking,67621000006112,Very heavy cigarette smoker (40+ cigs/day),"",""
+smoking,904041000006113,Waking time to first cigarette,"",""
+smoking,1809121000006113,Waterpipe tobacco consumption,"",""
+smoking,2170961000000116,Waterpipe tobacco consumption,"",""
+smoking,909391000006117,[RFC] Smoking cessation,"",""
+smoking,397971000006117,[X]Mental and behav dis due to use tobacco: amnesic syndrome,"",""
+smoking,397981000006119,[X]Mental and behav dis due to use tobacco: dependence syndr,"",""
+smoking,397671000006112,[X]Mental and behavioural disorders due to use of tobacco: acute intoxication,"",""
+smoking,397911000006114,[X]Mental and behavioural disorders due to use of tobacco: harmful use,"",""
+smoking,397271000006110,[X]Mental and behavioural disorders due to use of tobacco: other mental and behavioural disorders,"",""
+smoking,397681000006110,[X]Mental and behavioural disorders due to use of tobacco: psychotic disorder,"",""
+smoking,397181000006117,[X]Mental and behavioural disorders due to use of tobacco: residual and late-onset psychotic disorder,"",""
+smoking,397461000006119,[X]Mental and behavioural disorders due to use of tobacco: unspecified mental and behavioural disorder,"",""
+smoking,397991000006116,[X]Mental and behavioural disorders due to use of tobacco: withdrawal state,"",""
+smoking,397281000006113,[X]Mental and behavioural disorders due to use of tobacco: withdrawal state with delirium,"",""
+smoking,250369017,Admitted tobacco consumption possibly untrue,"",160613002
+smoking,5495901000006112,Amount and type of tobacco smoked,"",266918002
+smoking,5003191000006110,Chain smoker,"",230065006
+smoking,344794017,Cigar consumption,"",230057008
+smoking,99639019,Cigar smoker,"",59978006
+smoking,344793011,Cigarette consumption,"",230056004
+smoking,1780396011,Cigarette pack-years,"",401201003
+smoking,108938018,Cigarette smoker,"",65568007
+smoking,503483019,Current smoker,"",77176002
+smoking,250385010,Date ceased smoking,"",160625004
+smoking,1592611000000110,Failed attempt to stop smoking,"",446172000
+smoking,5003171000006114,Heavy cigarette smoker,"",230063004
+smoking,819331000006110,Heavy cigarette smoker (20-39 cigs/day),"",160605003
+smoking,3422221000006116,Heavy smoker (over 20 per day),"",56771006
+smoking,250368013,Keeps trying to stop smoking,"",160612007
+smoking,5003151000006116,Light cigarette smoker,"",230060001
+smoking,743331000006116,Light cigarette smoker (1-9 cigs/day),"",160603005
+smoking,2474719011,Minutes from waking to first tobacco consumption,"",413173009
+smoking,5003161000006119,Moderate cigarette smoker,"",230062009
+smoking,700121000006118,Moderate cigarette smoker (10-19 cigs/day),"",160604004
+smoking,3419101000006116,Moderate smoker (20 or less per day),"",56578002
+smoking,1488578010,Not interested in stopping smoking,"",394873005
+smoking,11904991000006116,Occasional cigarette smoker,"",230059006
+smoking,5495951000006111,Occasional cigarette smoker (less than one cigarette/day),"",266920004
+smoking,5495941000006114,Occasional smoker,"",266920004
+smoking,397733018,Occasional smoker,"",428041000124106
+smoking,8153371000006117,Occasional tobacco smoker,"",428041000124106
+smoking,136515019,Pipe smoker,"",82302008
+smoking,344795016,Pipe tobacco consumption,"",230058003
+smoking,1488577017,Ready to stop smoking,"",394872000
+smoking,1780360012,Reason for restarting smoking,"",401159003
+smoking,250375014,Rolls own cigarettes,"",160619003
+smoking,128130017,Smoker,"",77176002
+smoking,137721000006115,Smoker - amount smoked,"",266918002
+smoking,4948531000006116,Smokes in bed,"",225934006
+smoking,7375991000006118,Smokes tobacco daily,"",449868002
+smoking,14616531000006112,Smoking,"",77176002
+smoking,216212011,Smoking reduced,"",134406006
+smoking,2670126018,Smoking restarted,"",308438006
+smoking,137791000006118,Smoking restarted,"",308438006
+smoking,2669652019,Smoking started,"",266929003
+smoking,1488576014,Thinking about stopping smoking,"",394871007
+smoking,250387019,Tobacco consumption NOS,"",266918002
+smoking,102921000006112,Tobacco smoking consumption,"",266918002
+smoking,5003141000006118,Trivial cigarette smoker,"",230059006
+smoking,88471000006112,Trivial cigarette smoker (less than one cigarette/day),"",266920004
+smoking,250372012,Trying to give up smoking,"",160616005
+smoking,5003181000006112,Very heavy cigarette smoker,"",230064005
+smoking,67621000006112,Very heavy cigarette smoker (40+ cigs/day),"",160606002
+smoking,8063181000006116,Wants to stop smoking,"",203191000000107
+smoking,2170961000000116,Waterpipe tobacco consumption,"",836001000000109
+smoking,6217281000006116,Aggressive ex-smoker,"",360900008
+smoking,5495901000006112,Amount and type of tobacco smoked,"",266918002
+smoking,2636041000006110,Cessation of smoking,"",8517006
+smoking,5003191000006110,Chain smoker,"",230065006
+smoking,250385010,Date ceased smoking,"",160625004
+smoking,3513101011,Date ceased using moist tobacco,"",735112005
+smoking,903041000006110,EX-Smoker NOS,"",266928006
+smoking,1059701000000119,Ex roll-up cigarette smoker,"",492191000000103
+smoking,649821000006115,Ex-cigar smoker,"",160621008
+smoking,418914010,Ex-cigarette smoker,"",281018007
+smoking,5496031000006112,Ex-cigarette smoker amount unknown,"",266928006
+smoking,250366012,Ex-heavy cigarette smoker (20-39/day),"",266924008
+smoking,250364010,Ex-light cigarette smoker (1-9/day),"",266922007
+smoking,250365011,Ex-moderate cigarette smoker (10-19/day),"",266923002
+smoking,649831000006117,Ex-pipe smoker,"",160620009
+smoking,649841000006110,Ex-smoker,"",8517006
+smoking,250371017,Ex-smoker - amount unknown,"",8517006
+smoking,3513199018,Ex-smoker for less than 1 year,"",735128000
+smoking,8017571000006117,Ex-smoker for more than 1 year,"",48031000119106
+smoking,250363016,Ex-trivial cigarette smoker (<1/day),"",266921000
+smoking,250367015,Ex-very heavy cigarette smoker (40+/day),"",266925009
+smoking,14494021000006110,Former smoker,"",8517006
+smoking,298701000000114,History of tobacco use,"",8517006
+smoking,6217151000006116,Intolerant ex-smoker,"",360890004
+smoking,344795016,Pipe tobacco consumption,"",230058003
+smoking,137721000006115,Smoker - amount smoked,"",266918002
+smoking,250373019,Stopped smoking,"",160617001
+smoking,4980561000006117,Time since stopped smoking,"",228486009
+smoking,250387019,Tobacco consumption NOS,"",266918002
+smoking,102921000006112,Tobacco smoking consumption,"",266918002
+smoking,3374141000006117,Tolerant ex-smoker,"",53896009
+smoking,5495921000006119,Never smoked,"",266919005
+smoking,7965041000006111,Never smoked any substance,"",221000119102
+smoking,397732011,Never smoked tobacco,"",266919005
+weight,253677014,Body weight,"",27113001
+weight,6251151000006116,Body weight measure,"",363808001
+weight,7037161000006118,Body weight without shoes,"",425024002
+weight,3514400010,Current body weight,"",735395000
+weight,11905011000006114,O/E - weight,"",162763007
+weight,253688015,O/E - weight NOS,"",27113001
+weight,4551811000006113,On examination - weight,"",162763007
+weight,13638231000006115,Self reported body weight,"",784399000
+weight,2934311000006118,Weight,"",27113001
